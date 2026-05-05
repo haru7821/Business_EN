@@ -1,0 +1,1648 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Daily Email English — 10 Min Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy: #0a2540;
+  --navy-light: #1a3a5c;
+  --navy-soft: #4a5d7e;
+  --ink: #1a1a1a;
+  --gray-900: #2c3e50;
+  --gray-700: #5a6c7d;
+  --gray-500: #8b95a3;
+  --gray-300: #d6dce3;
+  --gray-200: #e8ecf1;
+  --gray-100: #f4f6f9;
+  --gray-50: #fafbfc;
+  --white: #ffffff;
+  --accent: #c9a96e;
+  --success: #2d7a4f;
+  --warning: #b8860b;
+  --error: #b53e3e;
+  --shadow-sm: 0 1px 2px rgba(10, 37, 64, 0.04);
+  --shadow-md: 0 4px 12px rgba(10, 37, 64, 0.06);
+  --shadow-lg: 0 12px 32px rgba(10, 37, 64, 0.08);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Inter', -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+
+*{box-sizing:border-box; margin:0; padding:0;}
+
+html, body{
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--gray-50);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  font-size: 15px;
+}
+
+button{ font-family: inherit; cursor: pointer; }
+input, textarea, select{ font-family: inherit; }
+
+/* ─────── Layout ─────── */
+.app{
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 24px 80px;
+}
+
+/* ─────── Header ─────── */
+header{
+  border-bottom: 1px solid var(--gray-200);
+  padding-bottom: 28px;
+  margin-bottom: 36px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.brand-mark{
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.brand-title{
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 500;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.brand-title em{
+  font-style: italic;
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.brand-subtitle{
+  font-size: 13px;
+  color: var(--gray-700);
+  margin-top: 6px;
+}
+
+.stats{
+  display: flex;
+  gap: 32px;
+}
+
+.stat{
+  text-align: right;
+}
+
+.stat-label{
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  margin-bottom: 4px;
+}
+
+.stat-value{
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.stat-value .unit{
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--gray-500);
+  margin-left: 4px;
+}
+
+/* ─────── Tabs ─────── */
+.tabs{
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--gray-200);
+  margin-bottom: 28px;
+  overflow-x: auto;
+}
+
+.tab{
+  background: none;
+  border: none;
+  padding: 14px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-500);
+  position: relative;
+  transition: color .2s;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.tab:hover{ color: var(--navy); }
+.tab.active{ color: var(--navy); }
+.tab.active::after{
+  content: '';
+  position: absolute;
+  bottom: -1px; left: 0; right: 0;
+  height: 2px;
+  background: var(--navy);
+}
+
+/* ─────── Cards ─────── */
+.card{
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.card-title{
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+
+.eyebrow{
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.day-badge{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  border-radius: 100px;
+  padding: 6px 14px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--navy);
+  letter-spacing: 0.04em;
+}
+
+.day-badge .dot{
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+.day-badge.weekly .dot{ background: var(--accent); }
+
+/* ─────── Prompt ─────── */
+.prompt-section{
+  margin-bottom: 24px;
+}
+
+.prompt-label{
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.prompt-scenario{
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.5;
+  margin-bottom: 14px;
+  letter-spacing: -0.005em;
+}
+
+.meta-row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 14px 16px;
+  background: var(--gray-100);
+  border-radius: var(--radius-sm);
+  border-left: 2px solid var(--navy);
+}
+
+.meta-item{
+  font-size: 13px;
+  color: var(--gray-700);
+}
+
+.meta-item strong{
+  color: var(--navy);
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+/* ─────── Structure & Phrases ─────── */
+.section-title{
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title::before{
+  content: '';
+  width: 16px;
+  height: 1px;
+  background: var(--accent);
+}
+
+.structure-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.structure-item{
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+
+.structure-item-label{
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.structure-item-desc{
+  font-size: 13px;
+  color: var(--gray-700);
+  line-height: 1.5;
+}
+
+.phrases{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.phrase{
+  display: flex;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--gray-50);
+  border-left: 2px solid var(--accent);
+  border-radius: 2px;
+  font-size: 14px;
+  color: var(--gray-900);
+  line-height: 1.55;
+  font-style: italic;
+  font-family: var(--serif);
+}
+
+.phrase-num{
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--gray-500);
+  font-weight: 500;
+  font-style: normal;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+/* ─────── Editor ─────── */
+.editor-wrap{
+  position: relative;
+}
+
+.editor{
+  width: 100%;
+  min-height: 240px;
+  padding: 18px 20px;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--white);
+  resize: vertical;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.editor:focus{
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(10, 37, 64, 0.08);
+}
+
+.editor-meta{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--gray-500);
+}
+
+/* ─────── Buttons ─────── */
+.btn-row{
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.btn{
+  padding: 11px 22px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: all .15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-primary{
+  background: var(--navy);
+  color: var(--white);
+}
+.btn-primary:hover{ background: var(--navy-light); }
+.btn-primary:disabled{ background: var(--gray-300); cursor: not-allowed; }
+
+.btn-secondary{
+  background: var(--white);
+  color: var(--navy);
+  border-color: var(--gray-300);
+}
+.btn-secondary:hover{ border-color: var(--navy); }
+
+.btn-ghost{
+  background: transparent;
+  color: var(--gray-700);
+}
+.btn-ghost:hover{ color: var(--navy); }
+
+/* ─────── Feedback ─────── */
+.feedback{
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px dashed var(--gray-300);
+  display: none;
+}
+
+.feedback.visible{ display: block; }
+
+.feedback-loading{
+  text-align: center;
+  padding: 30px;
+  color: var(--gray-500);
+  font-size: 14px;
+}
+
+.feedback-loading::after{
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 8px;
+  border: 2px solid var(--gray-300);
+  border-top-color: var(--navy);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  vertical-align: middle;
+}
+
+@keyframes spin{ to { transform: rotate(360deg); } }
+
+.score-row{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.score-card{
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  text-align: center;
+}
+
+.score-label{
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  margin-bottom: 8px;
+}
+
+.score-value{
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.score-value .out-of{
+  font-size: 13px;
+  color: var(--gray-500);
+  font-weight: 400;
+}
+
+.feedback-section{
+  margin-bottom: 18px;
+}
+
+.feedback-section h4{
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.feedback-section p, .feedback-section li{
+  font-size: 13.5px;
+  color: var(--gray-900);
+  line-height: 1.65;
+}
+
+.feedback-section ul{ padding-left: 20px; }
+.feedback-section li{ margin-bottom: 6px; }
+
+.improved-version{
+  background: var(--gray-50);
+  border-left: 3px solid var(--success);
+  padding: 16px 18px;
+  border-radius: 2px;
+  font-size: 13.5px;
+  color: var(--gray-900);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  font-family: var(--sans);
+}
+
+/* ─────── Settings & History ─────── */
+.settings-grid{
+  display: grid;
+  gap: 18px;
+}
+
+.field-group{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label{
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: 0.02em;
+}
+
+.field-hint{
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.field-input{
+  padding: 11px 14px;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--white);
+  outline: none;
+  transition: border-color .2s;
+}
+
+.field-input:focus{ border-color: var(--navy); }
+
+.history-item{
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  padding: 18px 20px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all .15s;
+  background: var(--white);
+}
+
+.history-item:hover{
+  border-color: var(--navy);
+  box-shadow: var(--shadow-sm);
+}
+
+.history-meta{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.history-day{
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: 0.04em;
+}
+
+.history-date{
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.history-score{
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--success);
+}
+
+.history-prompt{
+  font-family: var(--serif);
+  font-size: 14px;
+  color: var(--gray-900);
+  line-height: 1.5;
+}
+
+.empty-state{
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--gray-500);
+}
+
+.empty-state .em-icon{
+  font-family: var(--serif);
+  font-size: 48px;
+  font-style: italic;
+  color: var(--gray-300);
+  margin-bottom: 12px;
+}
+
+.empty-state p{ font-size: 13px; }
+
+/* ─────── Progress bar ─────── */
+.progress-section{
+  margin-bottom: 24px;
+}
+
+.progress-bar{
+  height: 4px;
+  background: var(--gray-200);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.progress-fill{
+  height: 100%;
+  background: linear-gradient(90deg, var(--navy), var(--accent));
+  transition: width .4s;
+}
+
+.progress-meta{
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  margin-top: 6px;
+}
+
+/* ─────── Curriculum ─────── */
+.curriculum-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+  gap: 6px;
+}
+
+.curr-cell{
+  aspect-ratio: 1;
+  border: 1px solid var(--gray-200);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--gray-500);
+  background: var(--white);
+  position: relative;
+  cursor: pointer;
+  transition: all .15s;
+}
+
+.curr-cell:hover{ border-color: var(--navy); color: var(--navy); }
+.curr-cell.done{
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+}
+.curr-cell.today{
+  border-color: var(--accent);
+  border-width: 2px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.curr-cell.weekly::before{
+  content: '';
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.legend{
+  display: flex;
+  gap: 18px;
+  margin-top: 18px;
+  font-size: 12px;
+  color: var(--gray-700);
+  flex-wrap: wrap;
+}
+
+.legend-item{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+/* ─────── View states ─────── */
+.view{ display: none; }
+.view.active{ display: block; }
+
+/* ─────── Toast ─────── */
+.toast{
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: var(--navy);
+  color: var(--white);
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  box-shadow: var(--shadow-lg);
+  z-index: 100;
+  opacity: 0;
+  transition: all .3s;
+}
+
+.toast.show{
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* ─────── Responsive ─────── */
+@media (max-width: 640px){
+  .app{ padding: 24px 16px 60px; }
+  .card{ padding: 22px 18px; }
+  .brand-title{ font-size: 26px; }
+  .stat-value{ font-size: 22px; }
+  .stats{ gap: 20px; }
+  .score-row{ grid-template-columns: 1fr; }
+  header{ flex-direction: column; align-items: flex-start; }
+  .stats{ width: 100%; justify-content: flex-start; }
+  .stat{ text-align: left; }
+}
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ────────── HEADER ────────── -->
+  <header>
+    <div class="brand">
+      <div class="brand-mark">— Daily Practice · 100 Days</div>
+      <h1 class="brand-title">Email <em>English</em></h1>
+      <p class="brand-subtitle">Ten minutes a day toward fluent global communication.</p>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">Streak</div>
+        <div class="stat-value" id="streakValue">0<span class="unit">days</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Completed</div>
+        <div class="stat-value" id="completedValue">0<span class="unit">/100</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Day</div>
+        <div class="stat-value" id="dayValue">1</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ────────── TABS ────────── -->
+  <nav class="tabs">
+    <button class="tab active" data-view="today">Today's Practice</button>
+    <button class="tab" data-view="curriculum">Curriculum</button>
+    <button class="tab" data-view="history">History</button>
+    <button class="tab" data-view="settings">Settings</button>
+  </nav>
+
+  <!-- ────────── TODAY VIEW ────────── -->
+  <section class="view active" id="view-today">
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="eyebrow" id="todayEyebrow">Daily Exercise</div>
+          <h2 class="card-title" id="todayTitle">Loading…</h2>
+        </div>
+        <span class="day-badge" id="todayBadge">
+          <span class="dot"></span>
+          <span id="todayBadgeText">Day 1</span>
+        </span>
+      </div>
+
+      <!-- Prompt -->
+      <div class="prompt-section">
+        <div class="prompt-label">Scenario</div>
+        <div class="prompt-scenario" id="promptScenario"></div>
+        <div class="meta-row" id="promptMeta"></div>
+      </div>
+
+      <!-- Structure -->
+      <div class="prompt-section">
+        <h3 class="section-title">Email Structure</h3>
+        <div class="structure-grid" id="structureGrid"></div>
+      </div>
+
+      <!-- Phrases -->
+      <div class="prompt-section">
+        <h3 class="section-title">Useful Phrases</h3>
+        <div class="phrases" id="phrasesList"></div>
+      </div>
+
+      <!-- Editor -->
+      <div class="prompt-section">
+        <h3 class="section-title">Your Draft</h3>
+        <div class="editor-wrap">
+          <textarea class="editor" id="draftEditor" placeholder="Subject: ...&#10;&#10;Dear ...,&#10;&#10;Write your email here. Aim for clarity and a professional tone."></textarea>
+          <div class="editor-meta">
+            <span><span id="wordCount">0</span> words · <span id="timer">10:00</span></span>
+            <span id="autosaveStatus">Auto-saved</span>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="submitBtn">Get Feedback</button>
+          <button class="btn btn-secondary" id="saveBtn">Save Draft</button>
+          <button class="btn btn-ghost" id="clearBtn">Clear</button>
+          <button class="btn btn-ghost" id="skipBtn" style="margin-left:auto;">Skip to Next Day →</button>
+        </div>
+      </div>
+
+      <!-- Feedback -->
+      <div class="feedback" id="feedback"></div>
+    </div>
+  </section>
+
+  <!-- ────────── CURRICULUM VIEW ────────── -->
+  <section class="view" id="view-curriculum">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="eyebrow">100-Day Journey</div>
+          <h2 class="card-title">Curriculum Progress</h2>
+        </div>
+      </div>
+
+      <div class="progress-section">
+        <div class="progress-meta">
+          <span>Phase 1 · Foundations → Phase 4 · Mastery</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="curriculum-grid" id="curriculumGrid"></div>
+
+      <div class="legend">
+        <div class="legend-item"><span class="legend-dot" style="background:var(--navy);"></span>Completed</div>
+        <div class="legend-item"><span class="legend-dot" style="border:2px solid var(--accent); background:var(--white);"></span>Today</div>
+        <div class="legend-item"><span class="legend-dot" style="background:var(--white); border:1px solid var(--gray-300); position:relative;"><span style="position:absolute;top:0;right:0;width:4px;height:4px;border-radius:50%;background:var(--accent);"></span></span>Weekly Report</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── HISTORY VIEW ────────── -->
+  <section class="view" id="view-history">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="eyebrow">Your Drafts</div>
+          <h2 class="card-title">Practice History</h2>
+        </div>
+        <button class="btn btn-ghost" id="exportBtn">Export JSON</button>
+      </div>
+      <div id="historyList"></div>
+    </div>
+  </section>
+
+  <!-- ────────── SETTINGS VIEW ────────── -->
+  <section class="view" id="view-settings">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="eyebrow">Configuration</div>
+          <h2 class="card-title">Settings</h2>
+        </div>
+      </div>
+
+      <div class="settings-grid">
+
+        <div class="field-group">
+          <label class="field-label" for="apiKey">Groq API Key</label>
+          <input type="password" class="field-input" id="apiKey" placeholder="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" />
+          <span class="field-hint">
+            Get your free API key from <a href="https://console.groq.com/keys" target="_blank" style="color:var(--navy);">console.groq.com/keys</a>.
+            Stored locally in your browser only.
+          </span>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="apiModel">AI Model</label>
+          <select class="field-input" id="apiModel">
+            <option value="llama-3.3-70b-versatile">Llama 3.3 70B (Recommended)</option>
+            <option value="llama-3.1-8b-instant">Llama 3.1 8B (Faster)</option>
+            <option value="openai/gpt-oss-120b">GPT-OSS 120B</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="userName">Your Name</label>
+          <input type="text" class="field-input" id="userName" placeholder="NH" />
+          <span class="field-hint">Used in email sign-offs and feedback personalization.</span>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label">Reset Progress</label>
+          <button class="btn btn-secondary" id="resetBtn" style="align-self:flex-start;">Clear All Data</button>
+          <span class="field-hint">Removes all drafts, streak, and current day. Cannot be undone.</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ─────────────────────────────────────────────────
+   100-DAY EMAIL ENGLISH CURRICULUM
+   ───────────────────────────────────────────────── */
+
+const PROMPTS = [
+  // Phase 1 — Foundations (Days 1–25): clear, polite, basic business email
+  { day:1, type:'daily', title:'Clarifying Technical Specs', scenario:'A German supplier sent specifications for a new dialysis filter component, but two technical parameters are unclear. Write a short email asking for clarification before evaluation begins.', recipient:'Thomas Weber, Senior Engineer at supplier', goal:'Get clear answers without sounding demanding', tone:'Polite, professional', structure:[{label:'Greeting',desc:'Dear Thomas, / Hi Thomas,'},{label:'Context',desc:'Mention the document received and why you are writing.'},{label:'Action',desc:'Specify the two points you need clarified. Use bullets if helpful.'},{label:'Closing',desc:'Include a deadline and a thank-you.'}], phrases:['Thank you for sending the specifications for the new filter component.','Could you please clarify the following two points before we proceed?','We would appreciate your response by Friday so we can stay on schedule.'] },
+  { day:2, type:'daily', title:'Introducing Yourself to a New Counterpart', scenario:'You are now the technical lead for a project with a US-based partner company. Introduce yourself to their lead engineer and propose a 30-minute kickoff call next week.', recipient:'Sarah Chen, Lead Engineer (USA)', goal:'Make a strong first impression and propose a meeting', tone:'Warm, confident, professional', structure:[{label:'Greeting',desc:'Dear Sarah,'},{label:'Context',desc:'Introduce yourself: name, role, company, project.'},{label:'Action',desc:'Suggest 2–3 time options for a 30-minute call.'},{label:'Closing',desc:'Express looking forward to working together.'}], phrases:['I hope this email finds you well.','I am taking over as the technical lead for the dialysis monitor integration project.','Would any of the following times work for a 30-minute kickoff call?'] },
+  { day:3, type:'daily', title:'Replying to a Delayed Response', scenario:'You sent a question to your overseas counterpart 5 days ago and have not received a reply. Write a polite follow-up that is firm but not pushy.', recipient:'Hans Müller, Quality Manager (Germany)', goal:'Get a response without damaging the relationship', tone:'Polite but firm', structure:[{label:'Greeting',desc:'Dear Hans,'},{label:'Context',desc:'Reference your previous email with date.'},{label:'Action',desc:'Re-ask the key question. Mention impact if relevant.'},{label:'Closing',desc:'Offer to discuss by call if email is difficult.'}], phrases:['I am following up on my email from October 15 regarding the calibration tolerance.','I understand you are likely busy, but a quick reply would help us avoid project delays.','Please let me know if a brief call would be more convenient.'] },
+  { day:4, type:'daily', title:'Declining a Request Politely', scenario:'A counterpart asks you to take on additional testing scope by next week. You cannot deliver in that timeline. Decline politely but constructively.', recipient:'Mark Davies, Project Manager (UK)', goal:'Say no without harming the relationship; offer alternatives', tone:'Respectful, solution-oriented', structure:[{label:'Greeting',desc:'Hi Mark,'},{label:'Context',desc:'Acknowledge the request and its importance.'},{label:'Action',desc:'Explain why next week is not feasible. Propose alternative timeline or scope.'},{label:'Closing',desc:'Express commitment to support the project.'}], phrases:['Thank you for considering my team for this additional scope.','Unfortunately, our current workload makes it impossible to deliver by next week.','Could we explore completing it in two phases instead, with the first part delivered by November 5?'] },
+  { day:5, type:'daily', title:'Confirming a Meeting Agenda', scenario:'You have a video call scheduled with three overseas stakeholders next Tuesday. Send a confirmation email with a clear agenda.', recipient:'Three stakeholders (Germany, USA, Japan)', goal:'Align everyone on agenda and prep', tone:'Organized, clear', structure:[{label:'Greeting',desc:'Dear all,'},{label:'Context',desc:'Confirm date, time (with timezones), and link.'},{label:'Action',desc:'List 3–4 agenda items with time allocation.'},{label:'Closing',desc:'Ask for additions or pre-reads.'}], phrases:['I am writing to confirm our call on Tuesday, October 28, at 09:00 KST / 02:00 CET / 17:00 PT.','Please find the proposed agenda below.','If you would like to add any items, please let me know by Monday.'] },
+  { day:6, type:'daily', title:'Reporting a Minor Issue', scenario:'During testing of a new dialysis component, your team found a non-critical anomaly. Inform the design team without sounding alarmist.', recipient:'Design team lead (Japan)', goal:'Communicate the finding factually and propose next steps', tone:'Calm, factual', structure:[{label:'Greeting',desc:'Hi Tanaka-san,'},{label:'Context',desc:'Describe what was tested and what was observed.'},{label:'Action',desc:'State your interpretation and proposed next step.'},{label:'Closing',desc:'Offer to share data or get on a call.'}], phrases:['During endurance testing this week, we observed a slight pressure deviation around hour 18.','The anomaly is non-critical, but we believe it warrants a closer look.','I can share the raw data; would a 20-minute call this week work for your team?'] },
+  { day:7, type:'weekly', title:'Weekly Report — Engineering Update', scenario:'It is Monday. Write your weekly report email to your domestic boss summarizing last week\'s key engineering progress, blockers, and the upcoming week\'s priorities.', recipient:'Your direct manager (Korean, but report is in English for portfolio practice)', goal:'Concise, scannable status update', tone:'Direct, structured, executive-friendly', structure:[{label:'Subject',desc:'Weekly Report · W43 · [Project] · [Your name]'},{label:'Highlights',desc:'2–3 wins from last week.'},{label:'In Progress',desc:'Current focus areas with status.'},{label:'Blockers',desc:'Risks needing attention or escalation.'},{label:'This Week',desc:'Top 3 priorities.'}], phrases:['Highlights · Completed Phase 2 supplier audit; closed 4 of 5 open NCRs.','Blockers · Awaiting CE certification update from Notified Body — risk to Q4 launch.','This week · (1) Finalize DOE results, (2) Align with QA on validation plan, (3) Kick off vendor B negotiation.'] },
+  { day:8, type:'daily', title:'Asking for Help from a Senior Colleague', scenario:'You need technical input from a senior engineer in another country office. You have not worked with them before.', recipient:'Senior engineer (Germany), no prior contact', goal:'Get help warmly without overstepping', tone:'Humble, respectful, specific', structure:[{label:'Greeting',desc:'Dear Dr. Schmidt,'},{label:'Context',desc:'Explain how you got their name and what you are working on.'},{label:'Action',desc:'Ask one specific, well-scoped question.'},{label:'Closing',desc:'Acknowledge their time and offer flexibility.'}], phrases:['Your colleague Anna mentioned that you have deep expertise in membrane materials.','I would be very grateful for your input on one specific question, if you can spare 10 minutes.','I am happy to send a written summary if a meeting is difficult to arrange.'] },
+  { day:9, type:'daily', title:'Acknowledging Mistakes Professionally', scenario:'A specification you sent last week had an error in one parameter. The supplier has already started procurement. Send a correction.', recipient:'Supplier procurement lead', goal:'Own the error, minimize impact, propose next step', tone:'Direct, accountable, solution-oriented', structure:[{label:'Greeting',desc:'Dear Mr. Lee,'},{label:'Context',desc:'State the error clearly without over-apologizing.'},{label:'Action',desc:'Provide the corrected spec and ask about impact on procurement.'},{label:'Closing',desc:'Offer to join a call to resolve quickly.'}], phrases:['I want to flag a correction to the specification I sent on October 18.','The flow rate parameter should read 480 mL/min, not 450 mL/min.','Please let me know what impact this has on your procurement timeline so we can adjust.'] },
+  { day:10, type:'daily', title:'Sending a Quick Status Update', scenario:'A US partner asked yesterday about the status of a milestone. Send a 5-line status update — no fluff.', recipient:'US partner project manager', goal:'Maximum information, minimum words', tone:'Direct, scannable', structure:[{label:'Greeting',desc:'Hi Jennifer,'},{label:'Status',desc:'One sentence summary.'},{label:'Detail',desc:'2–3 bullets with concrete numbers.'},{label:'Closing',desc:'Next checkpoint date.'}], phrases:['Quick update on the validation milestone:','• 14 of 16 test cases passed; 2 require re-test after design tweak.','Next update: Friday EOD.'] },
+  { day:11, type:'daily', title:'Disagreeing Diplomatically', scenario:'A counterpart proposed a design approach you believe will not work. Disagree without being confrontational.', recipient:'Counterpart engineer (USA)', goal:'Push back on substance, protect the relationship', tone:'Respectful, evidence-based', structure:[{label:'Greeting',desc:'Hi Alex,'},{label:'Context',desc:'Acknowledge their proposal genuinely.'},{label:'Action',desc:'Explain your concern with data. Propose alternative.'},{label:'Closing',desc:'Invite discussion; do not insist.'}], phrases:['Thank you for the detailed proposal — I appreciate the thinking behind it.','I have a concern about the thermal load assumption; based on our testing, sustained operation may exceed the spec by 15%.','Would it be worth a short call to compare data?'] },
+  { day:12, type:'daily', title:'Thanking a Colleague Meaningfully', scenario:'A colleague went above and beyond to help your team meet a tight deadline. Send genuine thanks — not generic.', recipient:'Cross-functional colleague (Germany)', goal:'Express specific, sincere gratitude', tone:'Warm, specific, professional', structure:[{label:'Greeting',desc:'Dear Petra,'},{label:'Context',desc:'Reference what they specifically did.'},{label:'Action',desc:'State the impact on the project / team.'},{label:'Closing',desc:'Offer to reciprocate; CC their manager if appropriate.'}], phrases:['I want to thank you for your support last week — staying late on Wednesday to review our test data made a real difference.','Without your input, we would have missed the regulatory submission deadline.','I have CC\'d your manager so she is aware. Please let me know how I can return the favor.'] },
+  { day:13, type:'daily', title:'Escalating Without Burning Bridges', scenario:'A supplier has missed two deadlines. You need to escalate to their senior management while keeping the working relationship.', recipient:'Supplier VP, with day-to-day contact CC\'d', goal:'Communicate seriousness without personal attack', tone:'Firm, factual, professional', structure:[{label:'Greeting',desc:'Dear Mr. Brown,'},{label:'Context',desc:'State the facts and timeline objectively.'},{label:'Action',desc:'Explain business impact and ask for a path forward.'},{label:'Closing',desc:'Express commitment to partnership.'}], phrases:['I am writing to bring a recurring delay issue to your attention.','The deliveries on October 8 and October 22 were late by 5 and 7 days respectively, which has put our launch timeline at risk.','We value our partnership and would like to align on a recovery plan this week.'] },
+  { day:14, type:'weekly', title:'Weekly Report — Cross-functional Update', scenario:'Write your weekly report to your boss, this time emphasizing cross-functional dependencies (QA, Regulatory, Supply Chain) and what you need from them.', recipient:'Your direct manager', goal:'Show systems-thinking, not just engineering progress', tone:'Strategic, structured', structure:[{label:'Subject',desc:'Weekly Report · W44 · Cross-functional Status'},{label:'Engineering',desc:'Progress on your team\'s work.'},{label:'Dependencies',desc:'What you are waiting on from QA / RA / SCM.'},{label:'Decisions Needed',desc:'1–2 items needing manager input.'},{label:'Next Week',desc:'Top priorities.'}], phrases:['Engineering is on track; the bottleneck this week is dependency-driven.','Decisions needed · (1) Approval on supplier B fallback, (2) Sign-off on protocol amendment.','I would appreciate 15 minutes Tuesday to align on the two items above.'] },
+  { day:15, type:'daily', title:'Welcoming a New International Team Member', scenario:'A new engineer is joining your global project from the US team. Send a warm welcome email cc\'ing the team.', recipient:'New team member', goal:'Make them feel welcome and oriented', tone:'Warm, friendly, helpful', structure:[{label:'Greeting',desc:'Hi Maya, and welcome to the team!'},{label:'Context',desc:'Brief project intro, your role.'},{label:'Action',desc:'Suggest a 30-min intro call. List 2–3 docs to read.'},{label:'Closing',desc:'Open invitation for questions.'}], phrases:['Welcome to the team — we have been looking forward to your arrival.','I would love to schedule a 30-minute intro call this week to walk you through the project.','In the meantime, the attached two documents will give you helpful context.'] },
+  { day:16, type:'daily', title:'Requesting Documentation', scenario:'You need ISO 13485 audit reports from a supplier for a regulatory submission. The deadline is tight.', recipient:'Supplier QA manager', goal:'Get specific docs by a deadline, professionally', tone:'Specific, deadline-aware', structure:[{label:'Greeting',desc:'Dear Ms. Tanaka,'},{label:'Context',desc:'Explain why you need the documents.'},{label:'Action',desc:'List specific docs and the deadline. Provide upload method.'},{label:'Closing',desc:'Offer to discuss any concerns about confidentiality.'}], phrases:['For our upcoming MDR submission, we require the following ISO 13485 audit documentation:','Could you please provide these by Wednesday, November 5? They can be uploaded to our secure portal at the link below.','If there are any confidentiality concerns, I am happy to set up a call to discuss.'] },
+  { day:17, type:'daily', title:'Sharing Lessons Learned', scenario:'A project just wrapped up. Write a short email sharing 3 key lessons learned with the broader engineering team.', recipient:'Broader engineering team distribution list', goal:'Distill insights, encourage discussion', tone:'Reflective, professional', structure:[{label:'Greeting',desc:'Hi team,'},{label:'Context',desc:'Briefly note the project that just concluded.'},{label:'Action',desc:'List 3 lessons with one-sentence why.'},{label:'Closing',desc:'Invite questions; offer to present at next team meeting.'}], phrases:['As we close out the Mariner project, I wanted to share three lessons that may help future programs:','1. Early supplier qualification reduced our last-mile risk significantly.','I would be happy to share more detail at next week\'s engineering sync.'] },
+  { day:18, type:'daily', title:'Asking for Customer Feedback', scenario:'A hospital customer recently completed a 3-month evaluation of your dialysis equipment. Ask for structured feedback.', recipient:'Hospital biomedical engineering manager', goal:'Get useful, specific feedback', tone:'Appreciative, structured', structure:[{label:'Greeting',desc:'Dear Dr. Park,'},{label:'Context',desc:'Acknowledge the evaluation period and thank them.'},{label:'Action',desc:'Ask 3 specific questions. Offer 30-min call alternative.'},{label:'Closing',desc:'Mention how feedback will shape next-gen design.'}], phrases:['Thank you for completing the three-month evaluation of our V8 monitor.','To help us improve, would you be able to share your thoughts on the following three areas?','Your input will directly shape our next-generation design — we genuinely value it.'] },
+  { day:19, type:'daily', title:'Pushing Back on Scope Creep', scenario:'A stakeholder keeps adding small requirements to a project mid-stream. Write an email setting boundaries.', recipient:'Stakeholder (internal, US office)', goal:'Reset scope expectations professionally', tone:'Firm, business-like, collaborative', structure:[{label:'Greeting',desc:'Hi David,'},{label:'Context',desc:'Acknowledge the value of their input.'},{label:'Action',desc:'Reference original scope. Propose change-request process for new items.'},{label:'Closing',desc:'Confirm next decision point.'}], phrases:['I appreciate the additional ideas you have brought forward this past week.','To keep the November 30 launch on track, I would like to propose that any new scope from this point forward go through our change-request process.','Can we confirm the locked scope at our Thursday review?'] },
+  { day:20, type:'daily', title:'Communicating a Schedule Slip', scenario:'A milestone will slip by 2 weeks due to a supplier issue. Inform the project sponsor before they hear it elsewhere.', recipient:'Project sponsor (VP Engineering)', goal:'Be honest, show ownership, present a plan', tone:'Direct, accountable, solution-focused', structure:[{label:'Greeting',desc:'Dear Mr. Chen,'},{label:'Context',desc:'State the slip clearly upfront — no burying.'},{label:'Action',desc:'Explain root cause, mitigation, and revised plan.'},{label:'Closing',desc:'Offer a 15-min call.'}], phrases:['I want to give you advance notice that the validation milestone will slip by approximately two weeks.','Root cause: supplier delivered the wrong revision; corrective shipment is in transit and arrives November 8.','I would appreciate 15 minutes to walk through the revised plan in person.'] },
+  { day:21, type:'weekly', title:'Weekly Report — Risk-focused', scenario:'This week\'s report needs to surface emerging risks clearly to your boss. Use a risk-focused format.', recipient:'Your direct manager', goal:'Make risks visible and actionable', tone:'Analytical, structured', structure:[{label:'Subject',desc:'Weekly Report · W45 · Risk Watch'},{label:'Top Risk',desc:'1 risk: probability × impact, mitigation.'},{label:'Watch List',desc:'2–3 emerging risks.'},{label:'Closed Risks',desc:'What you de-risked this week.'},{label:'Ask',desc:'What you need from your manager.'}], phrases:['Top risk: CE certification timeline (probability: medium, impact: high) — mitigation in progress.','Watch list: (1) Supplier B capacity, (2) Internal QA bandwidth, (3) Customer V&V scheduling.','Ask: Could you raise the CE timeline at the steering committee on Wednesday?'] },
+  { day:22, type:'daily', title:'Networking Email — Reaching Out at a Conference', scenario:'You met a peer at a medical device conference last week. Follow up to stay connected.', recipient:'Peer engineer met at MEDICA conference', goal:'Build a professional connection', tone:'Friendly, low-pressure', structure:[{label:'Greeting',desc:'Hi Michael,'},{label:'Context',desc:'Reference where/when you met and a specific conversation point.'},{label:'Action',desc:'Suggest staying in touch. Optionally share a relevant link/article.'},{label:'Closing',desc:'No pressure on response time.'}], phrases:['It was great meeting you at the dialysis innovation panel at MEDICA last week.','Your point about closed-loop monitoring really stuck with me — I shared it with my team.','Let\'s stay in touch; happy to chat any time on industry trends.'] },
+  { day:23, type:'daily', title:'Internal Announcement', scenario:'Your team launched a new internal tool that helps cross-site collaboration. Announce it to the broader R&D org.', recipient:'R&D distribution list (~200 people)', goal:'Get adoption without sounding like marketing', tone:'Clear, useful, light enthusiasm', structure:[{label:'Greeting',desc:'Hi everyone,'},{label:'Context',desc:'What problem does this tool solve?'},{label:'Action',desc:'How to access. One screenshot or link.'},{label:'Closing',desc:'Office hours / questions contact.'}], phrases:['We have rolled out a new tool that lets engineering teams across sites share test data in real time.','You can access it at internal.vantive.com/labshare with your single sign-on.','I will host two 20-minute walkthroughs next week — calendar invites coming separately.'] },
+  { day:24, type:'daily', title:'Saying Goodbye to a Colleague', scenario:'A close colleague is leaving the company. Send a personal but professional farewell email.', recipient:'Departing colleague', goal:'Express genuine appreciation', tone:'Warm, sincere, not over-sentimental', structure:[{label:'Greeting',desc:'Dear Anna,'},{label:'Context',desc:'Reference shared work and what you learned from them.'},{label:'Action',desc:'Wish them well; offer to stay in touch (LinkedIn, etc.).'},{label:'Closing',desc:'Personal sign-off.'}], phrases:['I just heard the news and wanted to write before your last day.','Working with you on the Atlas project taught me a great deal about systems thinking.','Please stay in touch — I have sent you a LinkedIn invite. Wishing you all the best at the next chapter.'] },
+  { day:25, type:'daily', title:'Sending a Proposal Summary', scenario:'You have a 20-page technical proposal but a senior executive asked for "the bottom line" by email.', recipient:'Senior executive (US HQ)', goal:'Distill 20 pages into 5 lines that an executive can act on', tone:'Crisp, executive-friendly', structure:[{label:'Greeting',desc:'Dear Ms. Ramirez,'},{label:'Context',desc:'One sentence on what was studied.'},{label:'Recommendation',desc:'One sentence with the recommendation.'},{label:'Why',desc:'2–3 bullets with key supporting data.'},{label:'Ask',desc:'What decision/action is needed.'}], phrases:['Bottom line: We recommend Supplier B for the Phase 3 ramp-up.','Why: 22% lower unit cost, equal quality scores in our 60-day eval, 3-week shorter lead time.','Decision needed: Approval to issue PO by November 15.'] },
+
+  // Phase 2 — Negotiation & Influence (Days 26–50)
+  { day:26, type:'daily', title:'Negotiating a Price', scenario:'A supplier quoted 15% above your target. Open negotiation without damaging the relationship.', recipient:'Supplier sales director', goal:'Move toward your target without hostility', tone:'Firm, partnership-oriented', structure:[{label:'Greeting',desc:'Dear Mr. Yamada,'},{label:'Context',desc:'Acknowledge the quote and effort.'},{label:'Action',desc:'State your target and rationale (volume, partnership, market).'},{label:'Closing',desc:'Propose a call to find a path.'}], phrases:['Thank you for the detailed quote received on November 1.','Based on our projected 3-year volume of 80,000 units, we need to land closer to $42 per unit.','Could we find 30 minutes this week to explore a path that works for both sides?'] },
+  { day:27, type:'daily', title:'Convincing a Skeptical Stakeholder', scenario:'A senior stakeholder is skeptical of your proposed technology change. Make the case in writing.', recipient:'Skeptical senior stakeholder', goal:'Address concerns with evidence; do not dismiss', tone:'Respectful, data-driven', structure:[{label:'Greeting',desc:'Dear Dr. Lee,'},{label:'Context',desc:'Restate their concerns to show you heard them.'},{label:'Action',desc:'Address each with evidence. Acknowledge remaining uncertainty.'},{label:'Closing',desc:'Propose a small pilot.'}], phrases:['Thank you for sharing your concerns at last week\'s review — they prompted us to dig deeper.','On the durability question: our 1,000-hour test cycle showed less than 0.3% degradation.','Rather than committing fully, would you support a 6-week pilot with a single line?'] },
+  { day:28, type:'daily', title:'Handling an Angry Customer', scenario:'A hospital customer is frustrated about repeated service issues. Respond to de-escalate.', recipient:'Hospital biomedical engineering director (frustrated)', goal:'De-escalate, show ownership, commit to action', tone:'Calm, accountable, action-oriented', structure:[{label:'Greeting',desc:'Dear Mr. Singh,'},{label:'Context',desc:'Acknowledge the impact on them — not just the issue.'},{label:'Action',desc:'State immediate action and longer-term root-cause work.'},{label:'Closing',desc:'Personal commitment and next checkpoint.'}], phrases:['I understand how disruptive these repeated service issues have been for your patient care operations.','I am personally taking ownership; my team will be on-site Tuesday morning with replacement units.','You will hear from me directly with a root-cause report no later than November 18.'] },
+  { day:28, type:'weekly', title:'Weekly Report — KPI snapshot', scenario:'This week, present your weekly report as a KPI dashboard in email form.', recipient:'Your direct manager', goal:'Show measurable progress at a glance', tone:'Quantitative, scannable', structure:[{label:'Subject',desc:'Weekly Report · W46 · KPI Snapshot'},{label:'KPIs',desc:'4–5 metrics with target vs actual.'},{label:'Trends',desc:'1 sentence: what is improving / worsening.'},{label:'Action Items',desc:'2–3 things you are doing about it.'}], phrases:['KPIs vs target: Yield 94.2% (target 95%), DPM 320 (target 300), On-time delivery 97% (target 95%).','Trend: Yield slipped from 95.1% to 94.2% — root cause: incoming material variation.','Action: (1) Tightened incoming inspection, (2) Started SCAR with vendor.'] },
+  { day:29, type:'daily', title:'Persuading by Email', scenario:'You want resources for a new initiative. Make a written case to a leader you have not worked with directly.', recipient:'Director of Operations (no prior contact)', goal:'Earn a 30-minute meeting', tone:'Confident, business-case-driven', structure:[{label:'Greeting',desc:'Dear Mr. Hoffmann,'},{label:'Context',desc:'1 sentence on you. 1 sentence on why now.'},{label:'Action',desc:'Bottom-line value (saving / revenue / risk reduction).'},{label:'Closing',desc:'Ask for a 30-minute meeting; suggest two times.'}], phrases:['Anna Vogel suggested I reach out — she thought you would have insight into a manufacturing optimization opportunity I am exploring.','Initial analysis suggests $480K annual savings with a 4-month payback.','Would Tuesday 10:00 CET or Thursday 14:00 CET work for a 30-minute discussion?'] },
+  { day:30, type:'daily', title:'Asking for a Reference', scenario:'You are applying for an internal stretch role. Ask a former senior colleague for a reference.', recipient:'Former senior colleague', goal:'Make it easy for them to say yes', tone:'Warm, low-friction', structure:[{label:'Greeting',desc:'Hi James,'},{label:'Context',desc:'Reference your work history together briefly.'},{label:'Action',desc:'Specific role you are applying for. Offer to share resume / talking points.'},{label:'Closing',desc:'Make it easy to decline.'}], phrases:['I hope you have been well since the Phoenix program.','I am applying for a Senior Manager role on our global engineering team and would be honored if you could speak to my work as a reference.','I have attached my resume and three bullet points you might find helpful — but completely understand if the timing does not work.'] },
+
+  // Days 31-100: condensed for brevity but each fully formed
+  { day:31, type:'daily', title:'Project Kick-off Email', scenario:'You are launching a new global project. Send the kick-off email to all stakeholders.', recipient:'Global project team (12 people, 4 countries)', goal:'Align everyone on goal, roles, timeline', tone:'Energetic, organized', structure:[{label:'Greeting',desc:'Dear team,'},{label:'Goal',desc:'1–2 sentences: the project objective.'},{label:'Roles',desc:'Brief: who owns what.'},{label:'Cadence',desc:'Meeting rhythm.'},{label:'Next Step',desc:'First milestone date.'}], phrases:['I am pleased to kick off the Project Helix initiative — our goal is to launch the next-gen monitor in EU and APAC by Q3.','Workstream owners: Hardware (Tom), Software (Yuki), QA (Maya), Regulatory (Pierre).','First milestone: design freeze by December 15 — kick-off call scheduled Friday 09:00 UTC.'] },
+  { day:32, type:'daily', title:'Translating Korean Business Style for Global Audience', scenario:'You drafted an internal email in Korean style (long context, indirect ask). Rewrite it in global style: direct, scannable.', recipient:'Mixed Korean and global team', goal:'Be direct without being rude', tone:'Direct, structured', structure:[{label:'Lead with the ask',desc:'First line = what you need.'},{label:'Context',desc:'2–3 sentences max.'},{label:'Action',desc:'Specific, with date.'},{label:'Closing',desc:'Brief.'}], phrases:['I need your input on the test plan revision by Wednesday — details below.','Background: We added two new test cases after last week\'s design review.','Please review section 3.2 and reply with comments by November 13 EOD KST.'] },
+  { day:33, type:'daily', title:'Pre-meeting Email', scenario:'Send a pre-meeting email so the actual meeting can be 15 minutes instead of 45.', recipient:'4 meeting attendees', goal:'Make the meeting efficient', tone:'Prepared, considerate', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Decision',desc:'State the decision to be made.'},{label:'Pre-read',desc:'Link or attach 1–2 items.'},{label:'Ask',desc:'Read in advance; come ready with view.'}], phrases:['Tomorrow\'s 30-min meeting will decide whether to qualify Vendor B for ramp-up.','Please review the attached scorecard (2 pages) before joining.','Come ready with a Yes / No / More-info-needed view so we can decide quickly.'] },
+  { day:34, type:'daily', title:'Asking for Clearer Requirements', scenario:'A counterpart sent vague requirements. Ask for specifics without making them defensive.', recipient:'Cross-functional counterpart', goal:'Get specifics; do not blame', tone:'Curious, partnership', structure:[{label:'Greeting',desc:'Hi Linda,'},{label:'Context',desc:'Thank them for what they sent.'},{label:'Action',desc:'Ask 3 specific clarifying questions.'},{label:'Closing',desc:'Offer a 15-min call as alternative.'}], phrases:['Thank you for the requirements draft — it gives us a great starting point.','To make sure we build to the right target, three quick clarifications:','Happy to jump on a 15-minute call if that is faster than email.'] },
+  { day:35, type:'weekly', title:'Weekly Report — Looking Ahead', scenario:'This week\'s report focuses on the next 4 weeks of priorities and asks.', recipient:'Your direct manager', goal:'Forward-looking, strategic', tone:'Strategic, planning-oriented', structure:[{label:'Subject',desc:'Weekly Report · W47 · 4-Week Outlook'},{label:'Last Week',desc:'2 lines max.'},{label:'Next 4 Weeks',desc:'3–4 priorities with dates.'},{label:'Asks',desc:'2 specific manager asks.'}], phrases:['Last week: Closed Phase 2 audit; finalized Q4 hiring plan.','Next 4 weeks: (1) CE submission Nov 25, (2) Vendor B PO Dec 5, (3) Q1 budget draft Dec 12.','Asks: (1) 30-min on Q1 budget; (2) Steering input on hiring tradeoffs.'] },
+  { day:36, type:'daily', title:'Replying When You Don\'t Have All the Answers', scenario:'A senior asks a question you cannot answer fully yet. Reply professionally without faking knowledge.', recipient:'Senior leader', goal:'Show ownership without overpromising', tone:'Honest, action-oriented', structure:[{label:'Greeting',desc:'Dear Mr. Petrov,'},{label:'Partial Answer',desc:'What you do know.'},{label:'Plan',desc:'How and when you will get the rest.'},{label:'Closing',desc:'Specific date.'}], phrases:['On your question about Q1 capacity: we have firm data for the first two months but are still finalizing March.','I will have the complete picture by Monday after our supplier review.','I will send a full reply by 10:00 KST on November 18.'] },
+  { day:37, type:'daily', title:'Coordinating Across Time Zones', scenario:'Set up a recurring meeting that works for Korea, Germany, and US Pacific Time.', recipient:'5 attendees across 3 timezones', goal:'Be considerate of everyone\'s time', tone:'Practical, considerate', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Context',desc:'Acknowledge timezone challenge.'},{label:'Proposal',desc:'2–3 time options with all 3 zones noted.'},{label:'Closing',desc:'Set a deadline to vote.'}], phrases:['Setting up our recurring sync is tricky given KST + CET + PT, so I have proposed three options below.','Option A: Tuesday 16:00 KST / 09:00 CET / 00:00 PT — works for Korea + Germany, hard for US.','Please vote by Thursday EOD KST so I can lock the calendar.'] },
+  { day:38, type:'daily', title:'Welcoming Disagreement on Your Idea', scenario:'You proposed an approach. A peer disagreed publicly. Reply that welcomes the disagreement.', recipient:'Peer who pushed back', goal:'Stay open; protect the team culture', tone:'Open, secure', structure:[{label:'Greeting',desc:'Hi Carlos,'},{label:'Context',desc:'Thank them for engaging.'},{label:'Action',desc:'Acknowledge what is valid in their view; share your reasoning.'},{label:'Closing',desc:'Propose a way to decide.'}], phrases:['Thanks for raising those concerns in the review — better to surface them now than later.','You are right that the cost assumption is the weakest part of my proposal.','Could we run a focused 30-min session Friday with the cost data team to converge?'] },
+  { day:39, type:'daily', title:'Communicating a Win', scenario:'Your team won a hard-fought certification. Share the news with the broader org.', recipient:'Broader R&D / Quality org', goal:'Celebrate without bragging', tone:'Proud, gracious', structure:[{label:'Greeting',desc:'Hi everyone,'},{label:'News',desc:'1 sentence on what was achieved.'},{label:'Credit',desc:'Names of contributors.'},{label:'Impact',desc:'Why it matters for the company.'}], phrases:['I am thrilled to share that we received CE Mark approval for the V8 monitor on Friday.','Special thanks to Jin, Maya, Pierre, and the entire RA team for the past 14 months of work.','This unlocks our EU launch in Q1 — a major step toward our 2026 plan.'] },
+  { day:40, type:'daily', title:'Asking for Time-off Coverage', scenario:'You are taking a 2-week leave. Coordinate coverage with your team and inform stakeholders.', recipient:'Team + key stakeholders', goal:'Smooth handoff with no surprises', tone:'Organized, considerate', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Context',desc:'Dates of leave.'},{label:'Coverage',desc:'Who covers what during your absence.'},{label:'Escalation',desc:'Emergency contact.'}], phrases:['I will be on leave from December 23 to January 5; back online January 6.','During this time: Maya covers project decisions, Pierre handles regulatory questions.','For genuine emergencies, please contact Maya — I have briefed her fully.'] },
+  { day:41, type:'daily', title:'Following up After a Conference', scenario:'After speaking at a conference, follow up with three audience members who came to your booth.', recipient:'Three potential customers/partners', goal:'Nurture warm leads', tone:'Friendly, low-pressure', structure:[{label:'Greeting',desc:'Hi [Name],'},{label:'Context',desc:'Reference your specific conversation.'},{label:'Action',desc:'Provide a relevant resource or next step.'},{label:'Closing',desc:'No pressure.'}], phrases:['Great meeting you at our booth at MEDICA on Wednesday.','You asked about our adaptive flow algorithm — attaching a 2-page technical brief that goes deeper than what I could share at the booth.','No need to reply unless you have follow-up questions; happy to schedule a deeper dive whenever timing fits.'] },
+  { day:42, type:'weekly', title:'Weekly Report — After Launch', scenario:'You just launched a product last week. Write the weekly report covering early launch results.', recipient:'Your direct manager + steering committee', goal:'Honest early-launch picture', tone:'Honest, balanced (good + concerns)', structure:[{label:'Subject',desc:'Weekly Report · W48 · Launch +1 Week'},{label:'Wins',desc:'2 launch successes.'},{label:'Issues',desc:'Honest issues observed.'},{label:'Customer Voice',desc:'1–2 quotes / data points.'},{label:'Next Week',desc:'Top fixes / actions.'}], phrases:['Wins: 8 unit installs completed across 4 hospitals; zero critical complaints in week 1.','Issues: 3 sites flagged the alarm tone as too quiet — software fix in flight, target fix Dec 5.','Customer voice: "Setup was 30% faster than the previous gen" — Asan Medical Center.'] },
+  { day:43, type:'daily', title:'Asking a Customer for a Case Study', scenario:'A hospital had great results with your product. Ask if they would be willing to be featured in a case study.', recipient:'Hospital director', goal:'Get a yes without pressure', tone:'Respectful, mutual-benefit', structure:[{label:'Greeting',desc:'Dear Dr. Yamamoto,'},{label:'Context',desc:'Reference their results.'},{label:'Action',desc:'Explain what a case study involves and what they get from it.'},{label:'Closing',desc:'Easy to decline.'}], phrases:['Your team\'s 18% reduction in treatment time has been remarkable.','Would you be open to being featured in a brief case study? It typically involves a 1-hour interview and review of a 2-page write-up before publication.','Completely understand if internal policy makes this difficult.'] },
+  { day:44, type:'daily', title:'Internal RFC (Request for Comments)', scenario:'You want feedback on a proposal from across the engineering org. Send an RFC email.', recipient:'Engineering org', goal:'Get structured input within a deadline', tone:'Open, structured', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Context',desc:'What problem this proposal solves.'},{label:'Ask',desc:'Specific questions for feedback.'},{label:'Deadline',desc:'When + how to respond.'}], phrases:['I am sharing an RFC on our pipeline standardization proposal for your input.','Three specific questions I need your view on are listed in section 4 of the doc.','Please comment in the doc by Friday EOD; I will publish v2 the following Tuesday.'] },
+  { day:45, type:'daily', title:'Following Up on a Quiet Project', scenario:'A side project you sponsor has been quiet for 3 weeks. Check in without sounding accusatory.', recipient:'Project lead you sponsor', goal:'Re-engage without micromanaging', tone:'Curious, supportive', structure:[{label:'Greeting',desc:'Hi Daniel,'},{label:'Context',desc:'Mention the project and acknowledge you have been quiet too.'},{label:'Action',desc:'Ask open question; offer help.'},{label:'Closing',desc:'Light next step.'}], phrases:['I realized it has been a while since we last connected on the data pipeline initiative.','How is it going? Anything blocking you that I can help unblock from my side?','Happy to do a 20-minute sync next week if useful.'] },
+  { day:46, type:'daily', title:'Saying No to a Request from a Senior', scenario:'A senior leader asks you to take on something outside your scope. Decline gracefully.', recipient:'Senior leader from another function', goal:'Decline without damaging relationship', tone:'Respectful, alternative-offering', structure:[{label:'Greeting',desc:'Dear Mr. Becker,'},{label:'Context',desc:'Thank them for thinking of you.'},{label:'Decline',desc:'Honest reason without overexplaining.'},{label:'Alternative',desc:'Suggest a person or path that could help.'}], phrases:['Thank you for thinking of me for the supplier consolidation review — I am genuinely flattered.','Given my current load on the V8 launch and Phase 3 planning, I cannot give it the attention it deserves.','I would suggest reaching out to Anna in Strategic Sourcing; she has the depth and bandwidth to do this well.'] },
+  { day:47, type:'daily', title:'Rescheduling a Customer Meeting', scenario:'You need to reschedule a customer meeting due to a conflict. Communicate without losing trust.', recipient:'Hospital customer', goal:'Reschedule without seeming flaky', tone:'Apologetic but professional', structure:[{label:'Greeting',desc:'Dear Dr. Park,'},{label:'Context',desc:'Apologize briefly; do not over-explain.'},{label:'Action',desc:'Propose 2–3 new times.'},{label:'Closing',desc:'Reaffirm value of the meeting.'}], phrases:['I apologize for needing to reschedule our December 8 meeting due to an unavoidable conflict.','Would any of the following work: December 10 14:00, December 11 10:00, or December 15 15:00 KST?','I am committed to making this meeting count — I have prepared detailed answers to your earlier questions.'] },
+  { day:48, type:'daily', title:'Recommending a Hire', scenario:'A peer is hiring; you want to recommend a former colleague. Send a thoughtful endorsement email.', recipient:'Hiring manager (peer)', goal:'Honest, useful recommendation', tone:'Sincere, balanced', structure:[{label:'Greeting',desc:'Hi Maria,'},{label:'Context',desc:'Mention the role and how you know the person.'},{label:'Action',desc:'2–3 specific strengths with examples. 1 honest gap.'},{label:'Closing',desc:'Offer to discuss.'}], phrases:['I saw you are hiring for the Senior Verification Engineer role and want to recommend Hyun Park, who I worked with for 3 years at my previous company.','Strengths: deep test architecture knowledge, great at mentoring junior engineers, calm under pressure.','One honest gap: he is newer to global stakeholder management — but eager to grow there.'] },
+  { day:49, type:'weekly', title:'Weekly Report — Half-year Reflection', scenario:'It is the last week of June or December. Write a half-year reflection report instead of standard weekly.', recipient:'Your direct manager', goal:'Step back; show learning + ambition', tone:'Reflective, forward-looking', structure:[{label:'Subject',desc:'H1/H2 Reflection · [Your name]'},{label:'What Worked',desc:'2 wins.'},{label:'What I Learned',desc:'2 lessons.'},{label:'What I Want',desc:'1–2 growth areas for next half.'}], phrases:['Reflecting on H1: my team delivered the V8 launch and closed two major audits — proud of both.','Lesson: I underestimated cross-functional alignment time; for H2 I am budgeting 30% more time for it.','Growth area: I want to take on a global P&L scope in H2 — open to discussing a path.'] },
+  { day:50, type:'daily', title:'Asking for a Mentor', scenario:'You want to ask a senior leader to be an informal mentor. Make a clean ask.', recipient:'Senior leader', goal:'Get a yes without overburdening them', tone:'Humble, specific', structure:[{label:'Greeting',desc:'Dear Ms. Robinson,'},{label:'Context',desc:'Why them specifically.'},{label:'Action',desc:'Define the ask: 30 mins quarterly.'},{label:'Closing',desc:'Easy to decline.'}], phrases:['I have admired your work on global supply transformation, particularly your TED talk last year.','I would be honored if you would consider being an informal mentor — I am thinking 30 minutes once a quarter.','Completely understand if the timing or capacity is not right; either way, thank you for the inspiration.'] },
+
+  // Phase 3 — Strategic Communication (Days 51–75)
+  { day:51, type:'daily', title:'Influencing Without Authority', scenario:'You need a peer team to prioritize your project. You have no authority over them.', recipient:'Peer team lead', goal:'Get prioritization through influence, not power', tone:'Collaborative, win-win', structure:[{label:'Greeting',desc:'Hi Daniel,'},{label:'Context',desc:'Acknowledge their priorities.'},{label:'Action',desc:'Connect your ask to their goals.'},{label:'Closing',desc:'Offer a trade.'}], phrases:['I know your team is heads-down on the API platform launch — I am not trying to get in front of that.','If we can get 8 hours of your senior engineer\'s time over 2 weeks, our certification work directly unblocks your Q1 customer pilots.','Happy to free up time on our side for the load-test framework you mentioned needing.'] },
+  { day:52, type:'daily', title:'Defending a Decision Under Pressure', scenario:'A leader is questioning a decision your team made. Defend it with evidence.', recipient:'Leader questioning the decision', goal:'Defend without being defensive', tone:'Confident, evidence-based', structure:[{label:'Greeting',desc:'Dear Mr. Tan,'},{label:'Context',desc:'Restate the decision and constraints at the time.'},{label:'Action',desc:'Walk through the evidence and tradeoffs.'},{label:'Closing',desc:'Open to revisiting if new data warrants.'}], phrases:['On the Vendor A vs Vendor B decision: we chose A given three constraints — timeline, cost ceiling, IP terms.','Vendor B was 8% cheaper but their IP terms required us to license back our improvements, which long-term economics did not support.','If new data has emerged, I am very open to revisiting — happy to schedule 30 minutes.'] },
+  { day:53, type:'daily', title:'Saying "I Don\'t Know" Well', scenario:'In a project review, you were asked something you do not know. Reply confidently with a plan.', recipient:'Project review attendees', goal:'Show that not-knowing is fine when paired with action', tone:'Confident, transparent', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Context',desc:'Reference the question.'},{label:'Action',desc:'State what you know, what you don\'t, and your plan.'},{label:'Closing',desc:'Specific date for full answer.'}], phrases:['Following up on Klaus\'s question about the membrane lifecycle test results: I owe you a complete answer.','What I know: the 500-hour data is good. What I do not yet know: 1,000-hour data — testing completes November 28.','Full answer to the team by November 30 EOD.'] },
+  { day:54, type:'daily', title:'Communicating Strategy Change', scenario:'Strategy is shifting. You need to communicate the change to your team without scaring them.', recipient:'Your team', goal:'Bring them along; address fears honestly', tone:'Honest, steady, leading', structure:[{label:'Greeting',desc:'Hi team,'},{label:'Context',desc:'What is changing and why.'},{label:'Impact',desc:'What this means for them specifically.'},{label:'Closing',desc:'Open Q&A; team meeting Friday.'}], phrases:['Following the executive review last week, we are shifting our 2026 priorities from breadth to depth — fewer projects, deeper investment.','For our team specifically: we will pause Project Iris and double down on Helix; no role changes are planned.','I will hold a 60-minute open Q&A Friday — bring every question, including the hard ones.'] },
+  { day:55, type:'daily', title:'Asking for Headcount', scenario:'Make a written case to your manager for two new hires.', recipient:'Your direct manager', goal:'Get headcount approved', tone:'Business-case-driven', structure:[{label:'Greeting',desc:'Dear [Manager],'},{label:'Context',desc:'Business need.'},{label:'Action',desc:'Specific roles, ROI, timeline.'},{label:'Closing',desc:'Suggest decision date.'}], phrases:['As we scale to support APAC + EU launch, I need to formalize a request for two hires: a senior firmware engineer and a verification engineer.','Without these hires, I project a 6–8 week slip on Phase 3 milestones, which translates to ~$2.4M in delayed revenue.','I would appreciate a decision by December 15 to enable Q1 onboarding.'] },
+  { day:56, type:'weekly', title:'Weekly Report — Strategic', scenario:'Your manager wants a more strategic, less tactical weekly report. Rewrite the format.', recipient:'Your direct manager', goal:'Show strategic thinking, not just tasks', tone:'Strategic, executive', structure:[{label:'Subject',desc:'Weekly Report · W49 · Strategic'},{label:'Strategic Theme',desc:'1 theme for the week.'},{label:'Progress',desc:'How this week moved that theme forward.'},{label:'Decisions Ahead',desc:'1–2 strategic choices coming.'},{label:'Risks',desc:'1 strategic risk worth your attention.'}], phrases:['Theme: building a defensible cost advantage in Phase 3 — driver of 2026 margin.','Progress: locked in 14% materials savings via Vendor B qualification.','Decision ahead: in-house vs outsource for assembly — recommendation by W51.'] },
+  { day:57, type:'daily', title:'Sharing Bad News Internally', scenario:'A test failed and the launch will likely slip 4 weeks. Communicate to leadership.', recipient:'VP and senior stakeholders', goal:'Honest, ownership, plan', tone:'Honest, accountable, calm', structure:[{label:'Greeting',desc:'Dear all,'},{label:'Headline',desc:'State the impact upfront — not buried.'},{label:'Cause',desc:'Root cause briefly.'},{label:'Plan',desc:'Recovery plan with new dates.'},{label:'Closing',desc:'30-min review proposed.'}], phrases:['I want to flag that endurance test 03 failed Tuesday — the V8 launch will slip 4 weeks to February 12.','Root cause is a sealing material variation traced to a single supplier batch.','Recovery plan attached; I am proposing a 30-minute review Thursday with you and Maria from QA.'] },
+  { day:58, type:'daily', title:'Lobbying for a Project', scenario:'A project you care about is at risk of being deprioritized. Make a written case.', recipient:'Decision-maker', goal:'Save the project — or fail honestly', tone:'Passionate but evidence-based', structure:[{label:'Greeting',desc:'Dear [Decision-maker],'},{label:'Context',desc:'Why this matters now.'},{label:'Evidence',desc:'2–3 strong data points.'},{label:'Ask',desc:'Specific decision request.'}], phrases:['Before the prioritization review Friday, I wanted to share three data points on Project Iris that may not have made it into the deck.','(1) Customer ROI of 32% in our 6-week pilot. (2) Two warm follow-ons worth $4M. (3) Ten engineering weeks already invested — abandoning now is nearly the full sunk cost.','Asking only that we consider a reduced-scope continuation at 50% headcount through Q1.'] },
+  { day:59, type:'daily', title:'Apologizing for a Real Mistake', scenario:'Your team caused a real customer issue. Send a serious apology.', recipient:'Affected customer', goal:'Genuine apology + concrete remediation', tone:'Sincere, accountable, action-focused', structure:[{label:'Greeting',desc:'Dear Dr. Choi,'},{label:'Apology',desc:'Direct, no excuses.'},{label:'Action',desc:'Specific remediation.'},{label:'Closing',desc:'Personal commitment + follow-up date.'}], phrases:['I am writing personally to apologize for the firmware issue that disrupted treatments at your hospital this week.','Effective immediately: my team is on-site through this weekend; we are providing two backup units at no charge for 90 days.','You will hear from me again no later than December 1 with a complete root-cause report and prevention plan.'] },
+  { day:60, type:'daily', title:'Complimenting a Boss', scenario:'Your boss did something genuinely impressive. Send a sincere note without being a sycophant.', recipient:'Your boss', goal:'Sincere recognition', tone:'Genuine, specific, brief', structure:[{label:'Greeting',desc:'Hi [Boss],'},{label:'Specific',desc:'What specifically and what you noticed.'},{label:'Why it mattered',desc:'Impact you observed.'},{label:'Brief close',desc:'No ask.'}], phrases:['Just wanted to say: your handling of the Tuesday review was excellent.','The way you reframed the cost question shifted the whole conversation — I learned a lot about how to anchor an executive discussion.','Just wanted to share — no need to reply.'] },
+  { day:61, type:'daily', title:'Pre-empting Your Boss\'s Question', scenario:'You know your boss will ask a hard question in tomorrow\'s 1:1. Pre-empt it by email.', recipient:'Your direct manager', goal:'Show you are ahead of it', tone:'Confident, prepared', structure:[{label:'Greeting',desc:'Hi [Boss],'},{label:'Context',desc:'Mention the question you anticipate.'},{label:'Answer',desc:'Direct, structured answer.'},{label:'Closing',desc:'Offer to dig deeper in the 1:1.'}], phrases:['Ahead of our 1:1 tomorrow, I expect you may ask about the V8 yield trend — wanted to give you the answer in writing first.','Yield is at 94.2% (target 95%); root cause is incoming material variation from one supplier; corrective action plan in place; expect recovery by W50.','Happy to go deeper tomorrow on any aspect.'] },
+  { day:62, type:'daily', title:'Setting Expectations for a New Direct Report', scenario:'A new engineer joined your team. Send a written welcome that sets expectations.', recipient:'New direct report', goal:'Make first 30/60/90 days clear', tone:'Welcoming, clear, structured', structure:[{label:'Greeting',desc:'Hi Sora, welcome aboard!'},{label:'Context',desc:'Brief team mission.'},{label:'30/60/90',desc:'What success looks like at each stage.'},{label:'Closing',desc:'Offer support; first 1:1 booked.'}], phrases:['Welcome to the team — really excited you joined.','In your first 30 days, focus on listening, learning the codebase, and meeting the team. By day 60, lead one workstream. By day 90, own a project end-to-end.','Our first 1:1 is on the calendar for Thursday — bring questions, no answers needed.'] },
+  { day:63, type:'weekly', title:'Weekly Report — People-focused', scenario:'This week, dedicate the report to team health, hiring, retention.', recipient:'Your direct manager', goal:'Show you are managing humans, not just tasks', tone:'Empathetic, structured', structure:[{label:'Subject',desc:'Weekly Report · W50 · People Focus'},{label:'Team Health',desc:'1 honest sentence.'},{label:'Hiring',desc:'Pipeline status.'},{label:'Retention Risks',desc:'Honest assessment.'},{label:'Asks',desc:'What you need from your manager.'}], phrases:['Team health: morale is solid but I see early fatigue signs in the firmware group — addressing in 1:1s.','Hiring: 2 senior firmware roles in final-round; offers expected by Dec 15.','Retention risk: one senior engineer received an external offer — I am working a counter; will brief you offline.'] },
+  { day:64, type:'daily', title:'Sharing a Long-form Insight', scenario:'You wrote a 2-page memo on a strategic insight. Send it to leadership with a strong cover email.', recipient:'Senior leadership', goal:'Get them to actually read it', tone:'Confident, valuable', structure:[{label:'Greeting',desc:'Dear all,'},{label:'Hook',desc:'1 sentence: the insight.'},{label:'Why now',desc:'Why this matters this quarter.'},{label:'Ask',desc:'10 minutes of reading; 1 question.'}], phrases:['I have spent the past three weeks studying our APAC service margin and found one factor accounts for 60% of the gap with EU.','Attaching a 2-page memo — best read with a coffee.','One question for you after reading: should we add this to the Q1 strategic agenda?'] },
+  { day:65, type:'daily', title:'Closing the Loop', scenario:'A colleague helped you 3 months ago. The work is now done. Close the loop on the impact.', recipient:'Colleague who helped earlier', goal:'Show the impact of their help', tone:'Grateful, specific', structure:[{label:'Greeting',desc:'Hi Andre,'},{label:'Context',desc:'Reference what they helped with.'},{label:'Impact',desc:'Specific outcome.'},{label:'Closing',desc:'Offer to reciprocate.'}], phrases:['Closing the loop on the membrane material question you helped me with in September.','Your steer toward the EVA blend was key — we just passed certification with that material with zero non-conformities.','I owe you a coffee (or favor) — please collect any time.'] },
+
+  // Days 66–100: continuing themes
+  { day:66, type:'daily', title:'Killing a Project', scenario:'A project you led is being shut down. Communicate the closure to the team and stakeholders.', recipient:'Project team + stakeholders', goal:'End with dignity; preserve learning', tone:'Honest, respectful, forward-looking', structure:[{label:'Greeting',desc:'Hi team,'},{label:'Decision',desc:'State the closure clearly.'},{label:'Why',desc:'Honest reasons.'},{label:'What we keep',desc:'Lessons + IP that carry forward.'},{label:'Next',desc:'Where people go next.'}], phrases:['After this morning\'s steering review, the decision is to close out Project Iris by end of December.','Reasons: market shifted in Q3; 2026 priorities require the talent on the V8 platform.','We are preserving 3 specific learnings into the playbook — Maya is leading the writeup.'] },
+  { day:67, type:'daily', title:'Following up after No Response', scenario:'You sent an important request 2 weeks ago. Still no reply. Follow up firmly but kindly.', recipient:'Senior peer who hasn\'t responded', goal:'Get a response without burning the relationship', tone:'Firm, respectful', structure:[{label:'Greeting',desc:'Hi [Name],'},{label:'Context',desc:'Reference original email + date.'},{label:'Action',desc:'Re-state ask + impact of silence.'},{label:'Closing',desc:'Offer to call.'}], phrases:['Following up on my November 18 email regarding the Phase 3 supplier strategy.','Without your input by December 5, we will need to proceed with the default option, which I do not think is the strongest for the long term.','Happy to set up a 15-minute call this week — just reply with a time that works.'] },
+  { day:68, type:'daily', title:'Cold Outreach to a Potential Partner', scenario:'You want to explore a partnership with another company. Cold-email their head of innovation.', recipient:'Head of Innovation, target company', goal:'Earn a 30-minute discovery call', tone:'Confident, value-focused', structure:[{label:'Greeting',desc:'Dear Mr. Larsson,'},{label:'Hook',desc:'1 line: why them, why you.'},{label:'Value',desc:'Specific value proposition.'},{label:'Ask',desc:'30-min discovery call.'}], phrases:['Your recent paper on adaptive dialysis algorithms aligned closely with hardware capabilities we just released in our V8 platform.','I think there is a partnership worth exploring — your software + our hardware could materially shorten time-to-market for both sides.','Would 30 minutes in the next two weeks work? I can come to you or do video.'] },
+  { day:69, type:'daily', title:'Asking Smart Questions', scenario:'You are joining a new project. Send a single email with the smartest questions you can ask.', recipient:'Project lead (existing)', goal:'Show you are smart and ramping fast', tone:'Curious, prepared', structure:[{label:'Greeting',desc:'Hi Pierre,'},{label:'Context',desc:'You have read the docs.'},{label:'Questions',desc:'4–5 questions ranked by importance.'},{label:'Closing',desc:'Offer to discuss in next 1:1.'}], phrases:['I have spent the last two days reading the project background — really helpful.','Five questions I would value your view on, in order of importance: (1) ... (2) ... (3) ...','We can cover these in our Tuesday 1:1, or I am happy to write up my own thinking first if that is more useful.'] },
+  { day:70, type:'weekly', title:'Weekly Report — Year-end', scenario:'Last weekly report of the year. Summarize the year + ambition for next.', recipient:'Your direct manager', goal:'Reflect + commit', tone:'Reflective, ambitious', structure:[{label:'Subject',desc:'Weekly Report · Year-end · 2025'},{label:'Year wins',desc:'3 wins.'},{label:'Year lessons',desc:'2 honest lessons.'},{label:'2026 commit',desc:'1 bold commitment.'}], phrases:['2025 wins: V8 launched, CE certified, team grew from 8 to 14 with high retention.','Honest lessons: I underestimated how much my time would shift to people in H2; I will plan for it explicitly in 2026.','2026 commitment: own a $20M global P&L scope — would value your steer on the path.'] },
+  { day:71, type:'daily', title:'Restating a Decision', scenario:'A decision was made in a meeting but is being relitigated. Send a written summary closing it.', recipient:'Meeting attendees', goal:'End the loop', tone:'Calm, definitive', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Context',desc:'Reference the meeting.'},{label:'Decision',desc:'State decision + rationale clearly.'},{label:'Closing',desc:'Owner + dates for next steps.'}], phrases:['To close the loop on Tuesday\'s review: the decision is Vendor B for Phase 3 ramp.','Rationale: best on cost (8% lower), schedule (matches Q1), and IP terms.','Maya owns next steps; first checkpoint December 18.'] },
+  { day:72, type:'daily', title:'Asking for a Stretch Assignment', scenario:'You want a stretch project that is currently outside your scope. Make the ask.', recipient:'Senior leader who owns it', goal:'Get a stretch assignment', tone:'Confident, humble, specific', structure:[{label:'Greeting',desc:'Dear Ms. Johansson,'},{label:'Why',desc:'Why you, why now.'},{label:'Plan',desc:'How you would do it without dropping current work.'},{label:'Closing',desc:'30-min meeting.'}], phrases:['I would like to formally express interest in leading the supplier consolidation initiative.','I can do this within current scope by delegating two of my current workstreams to senior team members ready for it.','Could I get 30 minutes to walk you through the plan in detail?'] },
+  { day:73, type:'daily', title:'Thanking a Customer', scenario:'A customer has been with you for 5 years. Send a hand-written-feeling thank-you email at year-end.', recipient:'Long-term customer', goal:'Make them feel valued', tone:'Warm, sincere, specific', structure:[{label:'Greeting',desc:'Dear Dr. Hong,'},{label:'Context',desc:'Specific shared moment from the year.'},{label:'Gratitude',desc:'Sincere; not generic.'},{label:'Forward',desc:'Look ahead to 2026 collaboration.'}], phrases:['As 2025 closes, I wanted to write personally to thank you for five years of partnership.','The day in March when your team helped us through the firmware investigation is one I will not forget.','Looking forward to 2026 — I will be in Seoul January 8–10 and would love to stop by.'] },
+  { day:74, type:'daily', title:'Leadership Vision Email', scenario:'New year. Send your team your vision for the next 12 months.', recipient:'Your team', goal:'Inspire + clarify', tone:'Aspirational + grounded', structure:[{label:'Greeting',desc:'Hi team — happy new year.'},{label:'Theme',desc:'1 theme for the year.'},{label:'3 priorities',desc:'Concrete priorities under the theme.'},{label:'How we work',desc:'1–2 cultural commitments.'},{label:'Close',desc:'Open for input; team meeting Friday.'}], phrases:['Our 2026 theme: "Reliable at scale" — making what we build trusted by 100x more clinicians.','Three priorities: (1) ship V9, (2) reach 99.5% uptime in EU, (3) build a APAC service playbook.','How we work: I will protect maker time on Wednesdays; bring me bad news early.'] },
+  { day:75, type:'daily', title:'Bridging Korean and Global Communication', scenario:'You are translating an internal Korean memo from your boss for a global team. Adapt the style — not just the words.', recipient:'Global team', goal:'Capture intent without losing context', tone:'Faithful but global-style', structure:[{label:'Lead',desc:'Translate the conclusion to top.'},{label:'Context',desc:'Key context flattened from the original.'},{label:'Action',desc:'What you actually want from them.'},{label:'Cultural note',desc:'1 line if needed for translation context.'}], phrases:['Quick translation of the leadership memo from yesterday — adapted for our global context.','Bottom line: leadership wants us to lock 2026 priorities by January 15.','Cultural note: in the original, "consider carefully" carries a stronger urgency than the English suggests — please treat as a firm deadline.'] },
+
+  // Phase 4 — Mastery (Days 76–100)
+  { day:76, type:'daily', title:'Speaking to the Board', scenario:'You will present to the board next week. Send the pre-read with a 5-line cover email.', recipient:'Board members', goal:'Make 5 lines do the work of 50', tone:'Executive, ultra-concise', structure:[{label:'Greeting',desc:'Dear members,'},{label:'Headline',desc:'1 sentence.'},{label:'Why now',desc:'1 sentence.'},{label:'Ask',desc:'1 sentence.'},{label:'Pre-read',desc:'1 link, 1 page.'}], phrases:['Headline: V8 launched on plan; 2026 risk is concentrated in APAC service capacity.','Why now: Q1 planning needs board steer on a $5M service investment decision.','Ask: directional view by January 20.'] },
+  { day:77, type:'weekly', title:'Weekly Report — Resilient', scenario:'A week with major setback. Write the weekly report that is honest but resilient.', recipient:'Your direct manager', goal:'Honest about the hit; show you are not knocked off course', tone:'Honest, resilient', structure:[{label:'Subject',desc:'Weekly Report · W3 · Setback + Path'},{label:'Setback',desc:'Honest summary.'},{label:'Impact',desc:'Schedule + numbers.'},{label:'Path forward',desc:'Concrete plan.'},{label:'Confidence',desc:'1 honest line.'}], phrases:['Setback: Audit finding on Q1-1 — we will lose ~3 weeks on remediation.','Impact: Q1 launch shifts from March 15 to April 5; cost impact ~$120K.','Confidence: high that we recover; medium that we hit April 5 — will know by W6.'] },
+  { day:78, type:'daily', title:'Influencing Up', scenario:'Your boss\'s boss makes a decision you disagree with. Push back respectfully in writing.', recipient:'Skip-level leader', goal:'Be heard without being insubordinate', tone:'Respectful, direct, evidence-based', structure:[{label:'Greeting',desc:'Dear Mr. Kim,'},{label:'Context',desc:'Reference the decision.'},{label:'Concern',desc:'Specific, evidence-based.'},{label:'Alternative',desc:'Concrete alternative.'},{label:'Closing',desc:'Defer to their judgment if final.'}], phrases:['I want to share a concern about the Vendor C decision shared on Tuesday — purely as input.','My concern: their on-time-delivery in 2025 was 76%, vs Vendor B at 96%. For Phase 3, that gap risks our launch.','Alternative for consideration: split allocation 70/30 to manage risk while preserving the relationship benefits.'] },
+  { day:79, type:'daily', title:'Coaching Email to a Direct Report', scenario:'A direct report is performing below standard. Coach by email after a tough 1:1.', recipient:'Direct report', goal:'Reinforce the conversation in writing; create accountability', tone:'Direct, supportive, structured', structure:[{label:'Greeting',desc:'Hi Junho,'},{label:'Context',desc:'Reference the 1:1.'},{label:'Specific',desc:'Behavior + impact.'},{label:'Plan',desc:'Concrete steps + dates.'},{label:'Support',desc:'How you will help.'}], phrases:['Following up on our 1:1 yesterday so we both have it in writing.','Specific concern: documentation reviews are 5–7 days late, which is creating downstream pressure on the QA team.','Plan: by January 31, all reviews back within 48 hours; I will check in weekly until we are steady.'] },
+  { day:80, type:'daily', title:'Public Apology in a Group Chain', scenario:'You made a mistake in a public email chain. Apologize in front of everyone.', recipient:'CC list of original chain', goal:'Own it publicly; not over-apologize', tone:'Direct, accountable, brief', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Apology',desc:'Direct, no caveats.'},{label:'Correction',desc:'Correct the record.'},{label:'Forward',desc:'1 line: how to prevent it.'}], phrases:['I want to publicly correct an error in my email yesterday — I confused two suppliers in the cost comparison.','The corrected version: Vendor B is 8% lower than Vendor A, not 18%. The recommendation still stands but the magnitude is different.','My fault. Going forward, I will run cost numbers past Maya before sending similar comparisons.'] },
+  { day:81, type:'daily', title:'Saying Yes Strategically', scenario:'A senior leader asks you to take on something interesting. Say yes — but smart.', recipient:'Senior leader making the request', goal:'Yes that protects existing commitments', tone:'Enthusiastic but disciplined', structure:[{label:'Greeting',desc:'Dear Ms. Vargas,'},{label:'Yes',desc:'Clear yes.'},{label:'Plan',desc:'How you will do it without dropping balls.'},{label:'Ask',desc:'1 ask in return (if needed).'}], phrases:['Yes — I would be glad to lead the EU service strategy review.','To make this work, I will hand off the supplier audit work to Pierre, who is ready for it.','One ask: a 30-minute alignment with you before I kick off, ideally next week.'] },
+  { day:82, type:'daily', title:'Email That Drives Action', scenario:'You need 5 specific actions from 5 different people. Write 1 email that drives all 5.', recipient:'5 named people, CC team', goal:'Clarity that survives skimming', tone:'Action-clear, scannable', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Context',desc:'1 sentence.'},{label:'Actions table',desc:'Name | Action | Date.'},{label:'Closing',desc:'Quick reply if blocked.'}], phrases:['One email with five targeted asks for the launch — please find your name below.','Maya — finalize test report — Jan 12. Pierre — submit RA package — Jan 15. Tom — close vendor PO — Jan 10.','If anything is at risk, reply by EOD tomorrow with what you need.'] },
+  { day:83, type:'daily', title:'Managing a Long Email Thread', scenario:'A thread with 25 replies is going in circles. Write the email that ends it.', recipient:'Thread participants', goal:'Restore clarity; close the loop', tone:'Calm, organizing', structure:[{label:'Greeting',desc:'Hi all,'},{label:'Where we are',desc:'Summary in 3 lines.'},{label:'Decision needed',desc:'1 specific question.'},{label:'Process',desc:'How we decide + by when.'}], phrases:['Stepping back to summarize this thread — apologies for the long signal-to-noise.','Where we are: 3 distinct options on the table; main disagreement is on cost weighting.','Decision needed by Friday: pick A, B, or C. I propose a 30-minute call Thursday to decide; if you cannot attend, please send your view by Wednesday EOD.'] },
+  { day:84, type:'weekly', title:'Weekly Report — Final Polish', scenario:'A senior reads your weekly reports. Today, polish your format to its best version yet.', recipient:'Your direct manager + skip-level', goal:'Set a high bar for your own format', tone:'Crisp, executive', structure:[{label:'Subject',desc:'Weekly Report · W4 · [theme of the week]'},{label:'TL;DR',desc:'2 sentences max.'},{label:'Notable',desc:'2 wins, 2 risks.'},{label:'Decisions',desc:'1 ask of you.'},{label:'Lookahead',desc:'1-line theme for next week.'}], phrases:['TL;DR: V9 design freeze on track; APAC service hire is the watch-item.','Notable wins: closed audit, hired senior firmware role. Notable risks: APAC capacity, vendor C OTD.','Decision: I would value your steer on the APAC vs EU prioritization — happy with a 1-line view.'] },
+  { day:85, type:'daily', title:'Writing for a Non-native English Reader', scenario:'Rewrite a complex technical email in simpler English for non-native readers across your global team.', recipient:'Global engineering team (mixed English levels)', goal:'Maximum clarity; minimum cognitive load', tone:'Plain, structured, kind', structure:[{label:'Short sentences',desc:'Aim for under 20 words.'},{label:'Plain words',desc:'Use simple verbs.'},{label:'Visual hierarchy',desc:'Bullets, bold, headers.'},{label:'No idioms',desc:'Avoid culture-specific phrases.'}], phrases:['Test result: the device passed all 14 critical tests.','Two tests failed. Both failures relate to the same software bug.','We will fix the bug by January 20. We will then re-run the two tests.'] },
+  { day:86, type:'daily', title:'Teaching by Email', scenario:'A junior engineer asked a question that deserves a teaching answer, not just an answer.', recipient:'Junior engineer', goal:'Teach the framework, not just the answer', tone:'Generous, structured', structure:[{label:'Direct answer',desc:'Answer the question first.'},{label:'Why',desc:'The reasoning behind it.'},{label:'Framework',desc:'How to think about similar questions.'},{label:'Resources',desc:'1–2 readings.'}], phrases:['Direct answer: yes, you can ship the change without re-running the full validation suite.','Why: the change is in a non-safety code path with established mitigations.','Framework: ask three questions of any change — safety path? user-facing? regulatory-touching? If all three are no, fast-track is fine.'] },
+  { day:87, type:'daily', title:'Asking Better Status Questions', scenario:'You want better status updates from your team. Send a meta-email about how to give status.', recipient:'Your team', goal:'Upgrade the team\'s update style', tone:'Coaching, practical', structure:[{label:'Hook',desc:'Why this matters.'},{label:'Template',desc:'The new template.'},{label:'Example',desc:'1 good example, 1 less-good.'},{label:'Adoption',desc:'When to start.'}], phrases:['I want to upgrade how we share status — both upward and across.','New template: (1) headline, (2) what changed since last update, (3) what is on track / off, (4) what you need.','Starting next Monday — happy to review your first one personally if helpful.'] },
+  { day:88, type:'daily', title:'Bringing Bad News to Customers', scenario:'A planned firmware update will be delayed by 30 days. Inform 200 customers in one email.', recipient:'Customer distribution list', goal:'Honest, calm, professional', tone:'Honest, customer-first', structure:[{label:'Greeting',desc:'Dear Customer,'},{label:'News',desc:'Direct, no spin.'},{label:'Why',desc:'Brief, honest reason.'},{label:'What we are doing',desc:'Concrete actions.'},{label:'Contact',desc:'Real human contact.'}], phrases:['I am writing to inform you that the V8 firmware 4.2 release is delayed by 30 days, to February 28.','Reason: a low-frequency edge case identified in late-stage testing requires additional validation.','In the meantime, we will provide weekly progress updates and a dedicated support line at support@vantive.com / +1-800-...'] },
+  { day:89, type:'daily', title:'Internal Newsletter Email', scenario:'Once a month you send an engineering newsletter. Send the next one — keep people reading.', recipient:'R&D org (~200 people)', goal:'Read-rate above 60%', tone:'Engaging, scannable, useful', structure:[{label:'Subject',desc:'Catchy, specific.'},{label:'Top story',desc:'1 anchor item.'},{label:'In brief',desc:'4–5 short items.'},{label:'Spotlight',desc:'1 person, 100 words.'},{label:'Call to action',desc:'1 specific.'}], phrases:['This month: V8 launched, two patents filed, and we welcomed Maya to the team.','In brief: Q4 yield 95.4%, two new audits passed, three engineers got promoted.','Spotlight: Hyun Park led the firmware fix that saved our launch — read the 100-word story below.'] },
+  { day:90, type:'daily', title:'Saying Goodbye to Your Team', scenario:'You are moving to another role internally. Send a goodbye to your team that gives them a foundation, not just a hug.', recipient:'Your team', goal:'Set them up to thrive after you leave', tone:'Warm, grounding', structure:[{label:'News',desc:'1 sentence on your move.'},{label:'Gratitude',desc:'Specific, by name where you can.'},{label:'Continuity',desc:'Who is leading + when transition completes.'},{label:'Forward',desc:'Belief in them.'}], phrases:['I am moving to lead the global service organization starting February 1.','Specific gratitude: Maya, Pierre, Hyun, Junho, Sora — I learned more from each of you than I taught.','Continuity: Maya will lead the team in interim while we run a global search; transition complete by mid-March.'] },
+  { day:91, type:'weekly', title:'Weekly Report — Mastery', scenario:'You have done 90 days of these. This week\'s report should reflect mastery — efficient, clear, signal-rich.', recipient:'Your direct manager', goal:'Show how far you have come', tone:'Confident, signal-dense', structure:[{label:'Subject',desc:'WR · W7 · 1 line summary'},{label:'TL;DR',desc:'2 sentences.'},{label:'Signal',desc:'3 highest-signal items.'},{label:'Decisions for you',desc:'2 max.'},{label:'Closing',desc:'1 line lookahead.'}], phrases:['TL;DR: Helix launch on track for March 15; APAC capacity remains the only watch-item.','Signal: (1) audit passed clean, (2) 2 senior hires accepted, (3) Vendor B reliability up to 98% OTD.','Decisions for you: (1) APAC vs EU prioritization, (2) approval on $480K service investment.'] },
+  { day:92, type:'daily', title:'High-stakes Customer Recovery', scenario:'A flagship customer is considering leaving. Send the email that fights for the relationship.', recipient:'Senior decision-maker at flagship customer', goal:'Earn one more meeting', tone:'Honest, accountable, fighting-for-it', structure:[{label:'Greeting',desc:'Dear Dr. Schmidt,'},{label:'Acknowledge',desc:'Acknowledge the situation honestly.'},{label:'Action',desc:'What is changing — concrete.'},{label:'Ask',desc:'30 minutes to walk through it.'}], phrases:['I have heard you are considering alternatives — I take that as a serious signal that we have not been the partner you deserve.','Three concrete things changed in the last week: dedicated TAM, 2-hour response SLA, and quarterly executive reviews — at no additional cost.','Could I ask for 30 minutes to walk through it personally — anywhere, anytime in the next two weeks?'] },
+  { day:93, type:'daily', title:'Pitch Email to a Distinguished Partner', scenario:'You want to engage a distinguished academic-clinical partner. Cold-email a renowned expert.', recipient:'Distinguished clinical expert', goal:'Earn a 30-minute conversation', tone:'Respectful, intellectually substantive', structure:[{label:'Greeting',desc:'Dear Dr. Ortiz,'},{label:'Specific',desc:'Reference their specific work.'},{label:'Connection',desc:'Why our work intersects theirs.'},{label:'Ask',desc:'30 minutes — clear, specific.'}], phrases:['Your 2024 paper on adaptive ultrafiltration changed how my engineering team thinks about closed-loop control.','Our V9 platform implements a related approach — early data suggests 22% reduction in intradialytic hypotension events.','I would value 30 minutes of your time to share the data and get your honest critique.'] },
+  { day:94, type:'daily', title:'Closing the Year With a Customer', scenario:'Year-end personal note to a key customer. Make it real, not corporate.', recipient:'Key customer', goal:'Strengthen the human relationship', tone:'Warm, personal, professional', structure:[{label:'Greeting',desc:'Dear [Name],'},{label:'Specific moment',desc:'Reference one shared moment from the year.'},{label:'Recognition',desc:'Of them — their leadership.'},{label:'Forward',desc:'Looking ahead with optimism.'}], phrases:['As 2025 closes, the moment that stays with me is the day in May when your team and mine debugged the firmware issue together until 11 pm.','Your team\'s commitment to patient outcomes is the standard we measure ourselves against.','Looking forward to 2026 — wishing you and your family a peaceful holiday.'] },
+  { day:95, type:'daily', title:'Mentoring Email — Hard Truth', scenario:'A mentee is making a career mistake. Tell them — kindly, honestly.', recipient:'Mentee', goal:'Care enough to say the hard thing', tone:'Caring, candid', structure:[{label:'Greeting',desc:'Hi Sora,'},{label:'Care',desc:'Reaffirm you are on their side.'},{label:'Truth',desc:'The hard observation.'},{label:'Why it matters',desc:'Implication for them.'},{label:'Path',desc:'What to do about it.'}], phrases:['I am writing because I care about your career, and I would rather say this directly than watch from the sidelines.','The hard truth: chasing the title in the new role over the depth in your current role is, in my opinion, a mistake.','My suggestion: stay 12 more months, finish the V9 launch on your name, and then the next role chooses you.'] },
+  { day:96, type:'daily', title:'Difficult Reference Decline', scenario:'A former colleague asks you to be a reference. You can\'t honestly recommend them. Decline.', recipient:'Former colleague', goal:'Decline honestly without burning the bridge', tone:'Kind, honest, brief', structure:[{label:'Greeting',desc:'Hi James,'},{label:'Decline',desc:'Direct decline.'},{label:'Reason',desc:'Honest but kind.'},{label:'Alternative',desc:'Suggest someone else.'}], phrases:['Thank you for thinking of me — it means a lot.','I do not think I am the strongest reference for this particular role; my honest view would not give you the lift you need.','Worth asking Andre or Maya — both worked closer to your day-to-day work and would be stronger advocates.'] },
+  { day:97, type:'daily', title:'Defending Your Team', scenario:'Another leader criticized your team in a meeting. Defend them in writing — calmly.', recipient:'Other leader who criticized', goal:'Defend without escalation', tone:'Firm, professional, fact-based', structure:[{label:'Greeting',desc:'Hi Robert,'},{label:'Context',desc:'Reference the meeting.'},{label:'Facts',desc:'Correct any factual misstatements.'},{label:'Position',desc:'Defend your team\'s work.'},{label:'Closing',desc:'Open to direct conversation.'}], phrases:['I want to follow up on the comments about our QA process in Tuesday\'s review.','To put numbers on the table: our cycle time is 18% better than industry benchmark, and our release defect rate has dropped 40% YoY.','Happy to walk through the data with you any time — but my team did not deserve the framing they got Tuesday.'] },
+  { day:98, type:'weekly', title:'Weekly Report — Penultimate', scenario:'Penultimate weekly. Write the report you wish you had been writing all year.', recipient:'Your direct manager', goal:'Showcase your best version', tone:'Earned confidence', structure:[{label:'Subject',desc:'WR · W8 · [theme]'},{label:'TL;DR',desc:'1 sentence.'},{label:'Top 3',desc:'3 highest-signal items.'},{label:'Watch-items',desc:'2.'},{label:'1 ask',desc:'1 only.'}], phrases:['TL;DR: V9 freeze on track; CE prep accelerated.','Top 3: hit yield target, closed CE gap, signed flagship customer renewal.','1 ask: 30-min on Q2 hiring plan before Friday.'] },
+  { day:99, type:'daily', title:'Email About Email', scenario:'Send a short email to your team about how to write better emails (yes — meta).', recipient:'Your team', goal:'Improve their email habits', tone:'Coaching, practical', structure:[{label:'Hook',desc:'Why this matters.'},{label:'3 rules',desc:'3 specific rules.'},{label:'Adoption',desc:'When + how.'}], phrases:['I read 80+ team emails a week — three patterns would make our communication 30% sharper.','Rule 1: lead with the ask. Rule 2: 5 sentences max for status. Rule 3: name a specific person if you need an action.','Starting Monday — I will reply with one-line tips when I see opportunities. No judgment, just sharpening together.'] },
+  { day:100, type:'daily', title:'Day 100 — Your Voice', scenario:'You have done 100 days. Today, write any business email you want — your choice. There is no template. Use what you have learned.', recipient:'You decide.', goal:'Write the email only you would write.', tone:'Yours.', structure:[{label:'Choose',desc:'Pick a real situation you face this week.'},{label:'Apply',desc:'Use what you have learned about clarity, structure, and tone.'},{label:'Send',desc:'Actually send it (or save it for tomorrow).'},{label:'Reflect',desc:'Notice how different it feels from Day 1.'}], phrases:['You have written 100 emails. The 101st is just the next one.','Clarity is kindness; brevity is respect.','Your English does not need to be perfect to be effective — it needs to be clear.'] }
+];
+
+/* ─────────────────────────────────────────────────
+   STATE & STORAGE
+   ───────────────────────────────────────────────── */
+
+const STORAGE_KEY = 'daily_email_english_v1';
+
+const defaultState = {
+  currentDay: 1,
+  streak: 0,
+  lastCompletedDate: null,
+  completed: [], // [{day, date, prompt, draft, feedback, scores}]
+  apiKey: '',
+  apiModel: 'llama-3.3-70b-versatile',
+  userName: 'NH',
+  drafts: {} // {day: text}
+};
+
+let state = loadState();
+
+function loadState(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(!raw) return {...defaultState};
+    return {...defaultState, ...JSON.parse(raw)};
+  }catch(e){ return {...defaultState}; }
+}
+
+function saveState(){
+  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }catch(e){}
+}
+
+/* ─────────────────────────────────────────────────
+   STREAK LOGIC
+   ───────────────────────────────────────────────── */
+
+function todayStr(){
+  const d = new Date();
+  return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+}
+
+function daysBetween(d1, d2){
+  const a = new Date(d1), b = new Date(d2);
+  return Math.floor((b - a) / 86400000);
+}
+
+function updateStreakOnComplete(){
+  const today = todayStr();
+  if(state.lastCompletedDate === today) return;
+  if(!state.lastCompletedDate){
+    state.streak = 1;
+  } else {
+    const gap = daysBetween(state.lastCompletedDate, today);
+    if(gap === 1) state.streak += 1;
+    else if(gap === 0) {} // already counted
+    else state.streak = 1;
+  }
+  state.lastCompletedDate = today;
+}
+
+function checkStreakValidity(){
+  // If last completion was more than 1 day ago, streak still shows current value
+  // until a new completion. We won't auto-reset streak on load to be forgiving.
+  if(!state.lastCompletedDate){ state.streak = 0; return; }
+  const gap = daysBetween(state.lastCompletedDate, todayStr());
+  if(gap > 1){
+    // Streak is at risk visualization could go here, but we keep it simple:
+    // streak stays until a new completion happens
+  }
+}
+
+/* ─────────────────────────────────────────────────
+   RENDERING
+   ───────────────────────────────────────────────── */
+
+function getCurrentPrompt(){
+  return PROMPTS.find(p => p.day === state.currentDay) || PROMPTS[0];
+}
+
+function renderToday(){
+  const p = getCurrentPrompt();
+  if(!p) return;
+
+  document.getElementById('todayEyebrow').textContent =
+    p.type === 'weekly' ? 'Weekly Report Practice' : 'Daily Exercise';
+
+  document.getElementById('todayTitle').textContent = p.title;
+
+  const badge = document.getElementById('todayBadge');
+  badge.classList.toggle('weekly', p.type === 'weekly');
+  document.getElementById('todayBadgeText').textContent =
+    p.type === 'weekly' ? `Day ${p.day} · Weekly` : `Day ${p.day}`;
+
+  document.getElementById('promptScenario').textContent = p.scenario;
+
+  const meta = document.getElementById('promptMeta');
+  meta.innerHTML = `
+    <div class="meta-item"><strong>Recipient:</strong>${p.recipient}</div>
+    <div class="meta-item"><strong>Goal:</strong>${p.goal}</div>
+    <div class="meta-item"><strong>Tone:</strong>${p.tone}</div>
+  `;
+
+  const sg = document.getElementById('structureGrid');
+  sg.innerHTML = p.structure.map(s => `
+    <div class="structure-item">
+      <div class="structure-item-label">${s.label}</div>
+      <div class="structure-item-desc">${s.desc}</div>
+    </div>
+  `).join('');
+
+  const ph = document.getElementById('phrasesList');
+  ph.innerHTML = p.phrases.map((q, i) => `
+    <div class="phrase">
+      <span class="phrase-num">${String(i+1).padStart(2,'0')}</span>
+      <span>${q}</span>
+    </div>
+  `).join('');
+
+  // Restore draft
+  const editor = document.getElementById('draftEditor');
+  editor.value = state.drafts[p.day] || '';
+  updateWordCount();
+
+  // Hide any old feedback
+  document.getElementById('feedback').classList.remove('visible');
+  document.getElementById('feedback').innerHTML = '';
+}
+
+function renderHeader(){
+  document.getElementById('streakValue').innerHTML =
+    `${state.streak}<span class="unit">${state.streak === 1 ? 'day' : 'days'}</span>`;
+  document.getElementById('completedValue').innerHTML =
+    `${state.completed.length}<span class="unit">/100</span>`;
+  document.getElementById('dayValue').textContent = state.currentDay;
+}
+
+function renderCurriculum(){
+  const grid = document.getElementById('curriculumGrid');
+  const completedDays = new Set(state.completed.map(c => c.day));
+  grid.innerHTML = PROMPTS.map(p => {
+    const isDone = completedDays.has(p.day);
+    const isToday = p.day === state.currentDay;
+    const isWeekly = p.type === 'weekly';
+    const cls = ['curr-cell'];
+    if(isDone) cls.push('done');
+    if(isToday) cls.push('today');
+    if(isWeekly) cls.push('weekly');
+    return `<div class="${cls.join(' ')}" data-day="${p.day}" title="Day ${p.day}: ${p.title}">${p.day}</div>`;
+  }).join('');
+
+  document.querySelectorAll('.curr-cell').forEach(cell => {
+    cell.addEventListener('click', () => {
+      state.currentDay = parseInt(cell.dataset.day);
+      saveState();
+      renderHeader();
+      renderToday();
+      switchView('today');
+    });
+  });
+
+  const pct = Math.round((state.completed.length / 100) * 100);
+  document.getElementById('progressFill').style.width = pct + '%';
+  document.getElementById('progressPercent').textContent = pct + '%';
+}
+
+function renderHistory(){
+  const list = document.getElementById('historyList');
+  if(state.completed.length === 0){
+    list.innerHTML = `
+      <div class="empty-state">
+        <div class="em-icon">—</div>
+        <p>No drafts yet. Complete your first practice to see it here.</p>
+      </div>`;
+    return;
+  }
+
+  const sorted = [...state.completed].sort((a,b) => new Date(b.date) - new Date(a.date));
+  list.innerHTML = sorted.map(item => `
+    <div class="history-item" data-day="${item.day}">
+      <div class="history-meta">
+        <span class="history-day">Day ${item.day}${item.type === 'weekly' ? ' · Weekly' : ''}</span>
+        <span class="history-date">${item.date}</span>
+        ${item.scores ? `<span class="history-score">${item.scores.overall}/10</span>` : ''}
+      </div>
+      <div class="history-prompt">${item.title}</div>
+    </div>
+  `).join('');
+
+  document.querySelectorAll('.history-item').forEach(el => {
+    el.addEventListener('click', () => {
+      const day = parseInt(el.dataset.day);
+      const item = state.completed.find(c => c.day === day);
+      if(!item) return;
+      // Show in a simple modal-like alert for now
+      const drafted = item.draft || '(no draft)';
+      const fb = item.feedback || '(no feedback)';
+      const win = window.open('', '_blank');
+      win.document.write(`
+        <html><head><title>Day ${day} — ${item.title}</title>
+        <style>body{font-family:system-ui;max-width:720px;margin:40px auto;padding:0 20px;color:#222;line-height:1.6}h1{color:#0a2540}h2{margin-top:32px;color:#0a2540}pre{white-space:pre-wrap;background:#f4f6f9;padding:16px;border-radius:6px;font-family:inherit}</style>
+        </head><body>
+        <h1>Day ${day} — ${item.title}</h1>
+        <p><em>${item.date}</em></p>
+        <h2>Your Draft</h2><pre>${escapeHtml(drafted)}</pre>
+        <h2>Feedback</h2><div>${fb}</div>
+        </body></html>
+      `);
+    });
+  });
+}
+
+function escapeHtml(s){
+  return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function renderSettings(){
+  document.getElementById('apiKey').value = state.apiKey || '';
+  document.getElementById('apiModel').value = state.apiModel || 'llama-3.3-70b-versatile';
+  document.getElementById('userName').value = state.userName || '';
+}
+
+/* ─────────────────────────────────────────────────
+   VIEW SWITCHING
+   ───────────────────────────────────────────────── */
+
+function switchView(name){
+  document.querySelectorAll('.tab').forEach(t => {
+    t.classList.toggle('active', t.dataset.view === name);
+  });
+  document.querySelectorAll('.view').forEach(v => {
+    v.classList.toggle('active', v.id === 'view-' + name);
+  });
+  if(name === 'curriculum') renderCurriculum();
+  if(name === 'history') renderHistory();
+  if(name === 'settings') renderSettings();
+}
+
+/* ─────────────────────────────────────────────────
+   EDITOR
+   ───────────────────────────────────────────────── */
+
+function updateWordCount(){
+  const text = document.getElementById('draftEditor').value.trim();
+  const words = text ? text.split(/\s+/).length : 0;
+  document.getElementById('wordCount').textContent = words;
+}
+
+let saveTimer = null;
+function autosave(){
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    const p = getCurrentPrompt();
+    state.drafts[p.day] = document.getElementById('draftEditor').value;
+    saveState();
+    document.getElementById('autosaveStatus').textContent = 'Auto-saved';
+  }, 600);
+}
+
+/* ─────────────────────────────────────────────────
+   TIMER
+   ───────────────────────────────────────────────── */
+
+let timerInterval = null;
+let timerSeconds = 600;
+
+function startTimer(){
+  clearInterval(timerInterval);
+  timerSeconds = 600;
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    timerSeconds--;
+    if(timerSeconds <= 0){
+      clearInterval(timerInterval);
+      timerSeconds = 0;
+    }
+    updateTimerDisplay();
+  }, 1000);
+}
+
+function updateTimerDisplay(){
+  const m = Math.floor(timerSeconds / 60);
+  const s = timerSeconds % 60;
+  document.getElementById('timer').textContent = `${m}:${String(s).padStart(2,'0')}`;
+}
+
+/* ─────────────────────────────────────────────────
+   GROQ API CALL
+   ───────────────────────────────────────────────── */
+
+async function getFeedback(draft){
+  if(!state.apiKey){
+    showToast('Please add your Groq API key in Settings');
+    switchView('settings');
+    return null;
+  }
+
+  const p = getCurrentPrompt();
+  const systemPrompt = `You are an expert English business communication coach for global professionals. The user is a Korean engineer and people manager at a dialysis equipment company who needs to improve global communication skills. Be encouraging but precise. Focus on clarity, professionalism, and global communication style. Keep the user's voice — do not over-rewrite.
+
+Return your feedback as a JSON object with this exact structure:
+{
+  "scores": {
+    "grammar": <number 0-10>,
+    "tone": <number 0-10>,
+    "clarity": <number 0-10>,
+    "overall": <number 0-10>
+  },
+  "strengths": "<2-3 sentences highlighting what works well>",
+  "improvements": ["<specific suggestion 1>", "<specific suggestion 2>", "<specific suggestion 3>"],
+  "improved_version": "<a polished version of the email — keep their voice, fix issues>"
+}
+
+Output ONLY the JSON object. No markdown, no preamble, no explanation outside JSON.`;
+
+  const userPrompt = `**Exercise**
+Day ${p.day} · ${p.title}
+Scenario: ${p.scenario}
+Recipient: ${p.recipient}
+Goal: ${p.goal}
+Tone target: ${p.tone}
+
+**User's draft:**
+${draft}
+
+Please provide structured feedback in the JSON format specified.`;
+
+  try{
+    const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${state.apiKey}`
+      },
+      body: JSON.stringify({
+        model: state.apiModel || 'llama-3.3-70b-versatile',
+        messages: [
+          { role: 'system', content: systemPrompt },
+          { role: 'user', content: userPrompt }
+        ],
+        temperature: 0.5,
+        max_tokens: 2000,
+        response_format: { type: 'json_object' }
+      })
+    });
+
+    if(!response.ok){
+      const err = await response.text();
+      throw new Error(`API error ${response.status}: ${err.substring(0, 200)}`);
+    }
+
+    const data = await response.json();
+    const content = data.choices[0].message.content;
+    const parsed = JSON.parse(content);
+    return parsed;
+
+  } catch(err){
+    console.error('Feedback error:', err);
+    showToast('Feedback failed: ' + err.message);
+    return null;
+  }
+}
+
+function renderFeedback(fb){
+  const div = document.getElementById('feedback');
+  div.classList.add('visible');
+
+  const s = fb.scores || {};
+  const strengthsHtml = fb.strengths ? `
+    <div class="feedback-section">
+      <h4>Strengths</h4>
+      <p>${escapeHtml(fb.strengths)}</p>
+    </div>` : '';
+
+  const improvementsHtml = (fb.improvements && fb.improvements.length) ? `
+    <div class="feedback-section">
+      <h4>Suggestions for Improvement</h4>
+      <ul>${fb.improvements.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
+    </div>` : '';
+
+  const improvedHtml = fb.improved_version ? `
+    <div class="feedback-section">
+      <h4>Polished Version</h4>
+      <div class="improved-version">${escapeHtml(fb.improved_version)}</div>
+    </div>` : '';
+
+  div.innerHTML = `
+    <div class="score-row">
+      <div class="score-card">
+        <div class="score-label">Grammar</div>
+        <div class="score-value">${s.grammar ?? '—'}<span class="out-of">/10</span></div>
+      </div>
+      <div class="score-card">
+        <div class="score-label">Tone</div>
+        <div class="score-value">${s.tone ?? '—'}<span class="out-of">/10</span></div>
+      </div>
+      <div class="score-card">
+        <div class="score-label">Clarity</div>
+        <div class="score-value">${s.clarity ?? '—'}<span class="out-of">/10</span></div>
+      </div>
+    </div>
+    ${strengthsHtml}
+    ${improvementsHtml}
+    ${improvedHtml}
+    <div class="btn-row" style="margin-top:24px;">
+      <button class="btn btn-primary" id="completeBtn">Mark Complete & Next Day</button>
+      <button class="btn btn-secondary" id="reviseBtn">Revise My Draft</button>
+    </div>
+  `;
+
+  document.getElementById('completeBtn').addEventListener('click', completeAndNext);
+  document.getElementById('reviseBtn').addEventListener('click', () => {
+    div.classList.remove('visible');
+    document.getElementById('draftEditor').focus();
+  });
+}
+
+function completeAndNext(){
+  const p = getCurrentPrompt();
+  const draft = document.getElementById('draftEditor').value;
+  const fbDiv = document.getElementById('feedback');
+
+  // Find score from rendered feedback if available
+  const overallText = fbDiv.querySelectorAll('.score-value')[0]?.firstChild?.textContent;
+  const grammar = parseInt(fbDiv.querySelectorAll('.score-value')[0]?.firstChild?.textContent) || null;
+  const tone = parseInt(fbDiv.querySelectorAll('.score-value')[1]?.firstChild?.textContent) || null;
+  const clarity = parseInt(fbDiv.querySelectorAll('.score-value')[2]?.firstChild?.textContent) || null;
+  const overall = grammar && tone && clarity ? Math.round((grammar+tone+clarity)/3) : null;
+
+  // Don't double-add
+  if(!state.completed.find(c => c.day === p.day)){
+    state.completed.push({
+      day: p.day,
+      date: todayStr(),
+      title: p.title,
+      type: p.type,
+      draft,
+      feedback: fbDiv.innerHTML,
+      scores: { grammar, tone, clarity, overall }
+    });
+  }
+
+  updateStreakOnComplete();
+
+  // Move to next day
+  if(state.currentDay < 100){
+    state.currentDay += 1;
+  }
+
+  saveState();
+  renderHeader();
+  renderToday();
+  showToast(`Day ${p.day} complete · Streak: ${state.streak}`);
+}
+
+/* ─────────────────────────────────────────────────
+   TOAST
+   ───────────────────────────────────────────────── */
+
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+/* ─────────────────────────────────────────────────
+   EVENT BINDINGS
+   ───────────────────────────────────────────────── */
+
+document.querySelectorAll('.tab').forEach(t => {
+  t.addEventListener('click', () => switchView(t.dataset.view));
+});
+
+document.getElementById('draftEditor').addEventListener('input', () => {
+  updateWordCount();
+  document.getElementById('autosaveStatus').textContent = 'Saving…';
+  autosave();
+});
+
+document.getElementById('submitBtn').addEventListener('click', async () => {
+  const draft = document.getElementById('draftEditor').value.trim();
+  if(!draft){
+    showToast('Please write your draft first.');
+    return;
+  }
+  const fbDiv = document.getElementById('feedback');
+  fbDiv.classList.add('visible');
+  fbDiv.innerHTML = `<div class="feedback-loading">Generating feedback</div>`;
+
+  const fb = await getFeedback(draft);
+  if(fb) renderFeedback(fb);
+  else fbDiv.classList.remove('visible');
+});
+
+document.getElementById('saveBtn').addEventListener('click', () => {
+  autosave();
+  showToast('Draft saved.');
+});
+
+document.getElementById('clearBtn').addEventListener('click', () => {
+  if(confirm('Clear your current draft?')){
+    document.getElementById('draftEditor').value = '';
+    autosave();
+    updateWordCount();
+  }
+});
+
+document.getElementById('skipBtn').addEventListener('click', () => {
+  if(state.currentDay < 100){
+    state.currentDay += 1;
+    saveState();
+    renderHeader();
+    renderToday();
+    showToast(`Skipped to Day ${state.currentDay}`);
+  } else {
+    showToast('You are on Day 100!');
+  }
+});
+
+document.getElementById('apiKey').addEventListener('change', e => {
+  state.apiKey = e.target.value.trim();
+  saveState();
+  showToast('API key saved');
+});
+
+document.getElementById('apiModel').addEventListener('change', e => {
+  state.apiModel = e.target.value;
+  saveState();
+});
+
+document.getElementById('userName').addEventListener('change', e => {
+  state.userName = e.target.value.trim();
+  saveState();
+});
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  if(confirm('Reset all data? This will clear your streak, completed days, and drafts.')){
+    state = {...defaultState};
+    saveState();
+    renderHeader();
+    renderToday();
+    renderSettings();
+    showToast('All data reset');
+  }
+});
+
+document.getElementById('exportBtn').addEventListener('click', () => {
+  const blob = new Blob([JSON.stringify(state.completed, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `email-english-history-${todayStr()}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+/* ─────────────────────────────────────────────────
+   INIT
+   ───────────────────────────────────────────────── */
+
+checkStreakValidity();
+renderHeader();
+renderToday();
+startTimer();
+</script>
+
+</body>
+</html>
